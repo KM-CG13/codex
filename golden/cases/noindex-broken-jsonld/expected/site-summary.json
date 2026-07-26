@@ -1,0 +1,163 @@
+{
+  "analyzed_page_count": 1,
+  "category_scores": [
+    {
+      "applicable_weight": 4.0,
+      "category": "crawlability",
+      "fail_count": 0,
+      "pass_count": 2,
+      "score": 100.0,
+      "unknown_count": 1,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 6.0,
+      "category": "indexability",
+      "fail_count": 1,
+      "pass_count": 0,
+      "score": 8.3,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 5.0,
+      "category": "metadata",
+      "fail_count": 1,
+      "pass_count": 0,
+      "score": 20.0,
+      "unknown_count": 0,
+      "warning_count": 2
+    },
+    {
+      "applicable_weight": 3.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 1,
+      "score": 83.3,
+      "unknown_count": 1,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 4.0,
+      "category": "structured_data",
+      "fail_count": 1,
+      "pass_count": 0,
+      "score": 12.5,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 3.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 1,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    }
+  ],
+  "critical_blocker_ids": [
+    "index.noindex:d59472623fc2049a"
+  ],
+  "issue_groups": [
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The page declares noindex",
+      "rule_id": "index.noindex",
+      "severity": "critical"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The page title is missing",
+      "rule_id": "metadata.title",
+      "severity": "high"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "Embedded structured data contains parsing errors",
+      "rule_id": "structured_data.parseable",
+      "severity": "high"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The page has no canonical URL",
+      "rule_id": "canonical.present",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The meta description is missing",
+      "rule_id": "metadata.description",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The page has no H1 heading",
+      "rule_id": "structure.h1_present",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "The document language is not declared",
+      "rule_id": "metadata.language",
+      "severity": "low"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://example.com/problem"
+      ],
+      "message": "No structured metadata was detected",
+      "rule_id": "structured_data.present",
+      "severity": "low"
+    }
+  ],
+  "page_count": 1,
+  "radar": {
+    "crawlability": 100.0,
+    "extractability": 83.3,
+    "indexability": 8.3,
+    "links": 100.0,
+    "metadata": 20.0,
+    "structured_data": 12.5
+  }
+}

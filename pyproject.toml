@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llmo-audit"
+version = "0.2.0"
+description = "Deterministic LLM-readiness website audit core"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "LLMO Audit contributors" }]
+dependencies = [
+  "defusedxml>=0.7,<1",
+  "extruct>=0.18,<1",
+  "httpx>=0.28,<1",
+  "jinja2>=3.1,<4",
+  "lxml>=5.3,<7",
+  "protego>=0.4,<1",
+  "pydantic>=2.11,<3",
+  "tldextract>=5.3,<6",
+  "trafilatura>=2.0,<3",
+  "typer>=0.16,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "hypothesis>=6.130,<7",
+  "pytest>=8.3,<10",
+  "respx>=0.22,<1",
+  "ruff>=0.11,<1",
+]
+
+[project.scripts]
+llmo-audit = "llmo_audit.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/llmo_audit"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [".tmp"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.format]
+quote-style = "double"

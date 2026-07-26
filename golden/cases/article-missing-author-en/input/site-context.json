@@ -1,0 +1,58 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "Practical migration planning guide { \"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"Practical migration planning guide\" } Practical migration planning guide A reliable migration begins with an inventory of services, owners, dependencies, and recovery requirements. Sequence the work Move low-risk components first, verify monitoring and access, and record the result before continuing. Define validation Each stage needs an observable success condition, a responsible reviewer, and a time limit for rollback. Keep the plan current Update the runbook when assumptions change so operators do not rely on stale dependencies or contact paths.",
+      "canonical_urls": [
+        "https://media.example.invalid/guides/migration"
+      ],
+      "description": "A practical guide to inventory, sequencing, validation, and rollback planning for service migrations.",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "Practical migration planning guide"
+        },
+        {
+          "level": 2,
+          "text": "Sequence the work"
+        },
+        {
+          "level": 2,
+          "text": "Define validation"
+        },
+        {
+          "level": 2,
+          "text": "Keep the plan current"
+        }
+      ],
+      "language": "en",
+      "links": [],
+      "main_text": "Practical migration planning guide A reliable migration begins with an inventory of services, owners, dependencies, and recovery requirements. Sequence the work Move low-risk components first, verify monitoring and access, and record the result before continuing. Define validation Each stage needs an observable success condition, a responsible reviewer, and a time limit for rollback. Keep the plan current Update the runbook when assumptions change so operators do not rely on stale dependencies or contact paths.",
+      "normalized_content_sha256": "fe3407171a8d9cecc1bf989e59ddaafa39dc66c8d8881b5bb5108cf1caab11dc",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://media.example.invalid/guides/migration",
+      "robots_directives": [],
+      "source_sha256": "c6e296c4f45c6130482ace16ddbee77e9b7569e24883bda496ad93bed846a537",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Practical migration planning guide"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "Practical migration planning guide",
+      "url": "https://media.example.invalid/guides/migration"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://media.example.invalid/guides/migration"
+}

@@ -1,0 +1,64 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ t('report.engineer.title') }}{% endblock %}
+{% block content %}
+<header>
+  <p class="muted">{{ t('report.engineer.eyebrow') }}</p>
+  <h1>{{ t('report.engineer.heading') }}</h1>
+  <div class="meta">
+    <span>{{ start_url }}</span>
+    <span>{{ t('pages', count=summary.page_count) }}</span>
+    <span>{{ t('critical_blockers_count', count=summary.critical_blocker_ids | length) }}</span>
+  </div>
+</header>
+
+<section class="grid">
+  <div>
+    <h2>{{ t('category_profile') }}</h2>
+    <ul class="score-list">
+      {% for item in summary.category_scores if item.applicable_weight > 0 %}
+      <li>
+        <span>{{ item.category.value | category_label }}</span>
+        <span class="bar"><span style="width: {{ item.score }}%"></span></span>
+        <strong>{{ "%.0f" | format(item.score) }}</strong>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="radar">{{ radar }}</div>
+</section>
+
+<h2>{{ t('actionable_findings') }}</h2>
+{% if not findings %}
+<div class="panel">{{ t('no_findings') }}</div>
+{% endif %}
+{% for finding in findings %}
+<article class="card finding {{ finding.severity.value }}">
+  <div>
+    <span class="tag {{ finding.severity.value }}">{{ finding.severity.value | enum_label }}</span>
+    <span class="tag">{{ finding.status.value | enum_label }}</span>
+    <code>{{ finding.rule_id }}</code>
+  </div>
+  <h3>{{ finding.message }}</h3>
+  {% if finding.url %}<p><a href="{{ finding.url }}">{{ finding.url }}</a></p>{% endif %}
+  <p><strong>{{ t('technical_impact') }}</strong> {{ finding.technical_impact }}</p>
+  <p><strong>{{ t('business_impact') }}</strong> {{ finding.business_impact }}</p>
+  {% if finding.remediation %}
+  <p><strong>{{ t('recommended_action') }}</strong> {{ finding.remediation.summary }}
+    <span class="muted">{{ t('owner') }}: {{ finding.remediation.owner | enum_label }} ·
+      {{ t('effort') }}: {{ finding.remediation.effort | enum_label }}</span>
+  </p>
+  {% endif %}
+  {% for evidence in finding.evidence %}
+  <table class="evidence">
+    <tr><th>{{ t('source') }}</th><td><code>{{ evidence.source }}</code></td></tr>
+    {% if evidence.selector %}<tr><th>{{ t('selector') }}</th><td><code>{{ evidence.selector }}</code></td></tr>{% endif %}
+    <tr><th>{{ t('actual') }}</th><td><code>{{ evidence.actual | localized_value }}</code></td></tr>
+    {% if evidence.expected is not none %}<tr><th>{{ t('expected') }}</th><td><code>{{ evidence.expected | localized_value }}</code></td></tr>{% endif %}
+    {% if evidence.note %}<tr><th>{{ t('note') }}</th><td>{{ evidence.note | localized_value }}</td></tr>{% endif %}
+  </table>
+  {% endfor %}
+  <p class="muted">{{ t('finding_id') }}: <code>{{ finding.finding_id }}</code> ·
+    {{ t('confidence') }}: {{ "%.0f%%" | format(finding.confidence * 100) }}</p>
+</article>
+{% endfor %}
+{% endblock %}

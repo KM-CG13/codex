@@ -1,0 +1,49 @@
+{
+  "approved_engine_version": "0.2.0",
+  "approved_ruleset_version": "2026.07",
+  "captured_at": "2026-07-26T00:00:00Z",
+  "case_id": "noindex-broken-jsonld",
+  "coverage": {
+    "capture_size": "single_page",
+    "languages": [
+      "und"
+    ],
+    "regression_targets": [
+      "extractability",
+      "metadata",
+      "robots",
+      "structured_data"
+    ],
+    "rendering_mode": "csr",
+    "site_type": "corporate",
+    "structured_data_state": "broken"
+  },
+  "expected_findings_sha256": "9dd64a711ad5fbdd489d3785b12354127987f6d5939358aca4b472ab7f45eceb",
+  "expected_summary_sha256": "25a5776ed7b1fa674e77fa83c482537e81048385ade816afd5bdc0cb6feb8ee3",
+  "intake_report_sha256": "23d66afb50118c35dd88923663d6608af4c4fb57f7751a0b40d7429e2c968c0d",
+  "notes": "noindex、本文なし、titleなし、壊れたJSON-LDの重大診断を保護する。",
+  "schema_version": "1.1",
+  "settings": {
+    "crawl_delay_seconds": 0.25,
+    "description_max_characters": 180,
+    "include_subdomains": false,
+    "max_concurrency": 1,
+    "max_pages": 1,
+    "max_redirects": 10,
+    "max_requests_per_host": 400,
+    "max_response_bytes": 5000000,
+    "min_main_text_characters": 200,
+    "obey_robots": true,
+    "report_locale": "ja",
+    "request_timeout_seconds": 20.0,
+    "retry_attempts": 2,
+    "retry_backoff_seconds": 0.5,
+    "strip_tracking_parameters": true,
+    "title_max_characters": 70,
+    "title_min_characters": 5,
+    "user_agent": "LLMOAuditBot/0.2 (+https://example.invalid/llmo-audit)"
+  },
+  "source_kind": "synthetic",
+  "source_url": "https://example.com/problem",
+  "title": "noindexと壊れたJSON-LD"
+}

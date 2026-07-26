@@ -1,0 +1,74 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ t('report.sales.title') }}{% endblock %}
+{% block content %}
+<header>
+  <p class="muted">{{ t('report.sales.eyebrow') }}</p>
+  <h1>{{ t('report.sales.heading') }}</h1>
+  <div class="meta">
+    <span>{{ start_url }}</span>
+    <span>{{ t('pages_reviewed', count=summary.page_count) }}</span>
+  </div>
+</header>
+
+<section class="grid">
+  <div class="card">
+    <div class="metric">{{ summary.critical_blocker_ids | length }}</div>
+    <div>{{ t('critical_blockers') }}</div>
+    <p class="muted">{{ t('critical_blockers.help') }}</p>
+  </div>
+  <div class="card">
+    <div class="metric">{{ summary.issue_groups | length }}</div>
+    <div>{{ t('grouped_opportunities') }}</div>
+    <p class="muted">{{ t('grouped_opportunities.help') }}</p>
+  </div>
+</section>
+
+{% if blockers %}
+<h2>{{ t('immediate_priorities') }}</h2>
+{% for finding in blockers %}
+<article class="card blocker">
+  <span class="tag critical">{{ 'critical' | enum_label }}</span>
+  <h3>{{ finding.message }}</h3>
+  <p>{{ finding.business_impact }}</p>
+  {% if finding.url %}<p class="muted">{{ finding.url }}</p>{% endif %}
+  {% if finding.remediation %}<p><strong>{{ t('next_action') }}</strong> {{ finding.remediation.summary }}</p>{% endif %}
+  <p class="muted">{{ t('evidence_reference') }}: {{ finding.finding_id }}</p>
+</article>
+{% endfor %}
+{% endif %}
+
+<section class="grid">
+  <div>
+    <h2>{{ t('readiness_profile') }}</h2>
+    <ul class="score-list">
+      {% for item in summary.category_scores if item.applicable_weight > 0 %}
+      <li>
+        <span>{{ item.category.value | category_label }}</span>
+        <span class="bar"><span style="width: {{ item.score }}%"></span></span>
+        <strong>{{ "%.0f" | format(item.score) }}</strong>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="muted">{{ t('score_disclaimer') }}</p>
+  </div>
+  <div class="radar">{{ radar }}</div>
+</section>
+
+<h2>{{ t('prioritized_opportunities') }}</h2>
+{% if not summary.issue_groups %}
+<div class="panel">{{ t('no_groups') }}</div>
+{% endif %}
+{% for group in summary.issue_groups[:15] %}
+<article class="card finding {{ group.severity.value }}">
+  <span class="tag {{ group.severity.value }}">{{ group.severity.value | enum_label }}</span>
+  <strong>{{ t('affected_pages', count=group.affected_count) }}</strong>
+  <h3>{{ group.message }}</h3>
+  <p class="muted">{{ t('evidence_rule') }}: {{ group.rule_id }}</p>
+</article>
+{% endfor %}
+
+<div class="panel">
+  <strong>{{ t('benchmark_status') }}</strong>
+  <p>{{ t('benchmark_note') }}</p>
+</div>
+{% endblock %}

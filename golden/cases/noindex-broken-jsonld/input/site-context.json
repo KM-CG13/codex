@@ -1,0 +1,34 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "{\"@context\":\"https://schema.org\",bad}",
+      "canonical_urls": [],
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [],
+      "links": [],
+      "main_text": "",
+      "normalized_content_sha256": "5e68c624dd78616b8f6ee916d3f7d70d30a9dc09805f60ea9009650a3c9eff6e",
+      "redirect_history": [],
+      "requested_url": "https://example.com/problem",
+      "robots_directives": [
+        "nofollow",
+        "noindex"
+      ],
+      "source_sha256": "a892e58d289278022d15d3c959ca7c98b28176fdd4b26e09ff1489ae52042519",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "parse_error": "Expecting property name enclosed in double quotes at line 1, column 34",
+          "syntax": "json-ld"
+        }
+      ],
+      "url": "https://example.com/problem"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://example.com/problem"
+}

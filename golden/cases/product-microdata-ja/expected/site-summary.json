@@ -1,0 +1,89 @@
+{
+  "analyzed_page_count": 1,
+  "category_scores": [
+    {
+      "applicable_weight": 4.0,
+      "category": "crawlability",
+      "fail_count": 0,
+      "pass_count": 2,
+      "score": 100.0,
+      "unknown_count": 1,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 9.0,
+      "category": "indexability",
+      "fail_count": 0,
+      "pass_count": 4,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 6.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 5,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 8.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 5,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 4.0,
+      "category": "structured_data",
+      "fail_count": 0,
+      "pass_count": 2,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 3.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 1,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 6.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 3,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    }
+  ],
+  "critical_blocker_ids": [],
+  "issue_groups": [],
+  "page_count": 1,
+  "radar": {
+    "consistency": 100.0,
+    "crawlability": 100.0,
+    "extractability": 100.0,
+    "indexability": 100.0,
+    "links": 100.0,
+    "metadata": 100.0,
+    "structured_data": 100.0
+  }
+}

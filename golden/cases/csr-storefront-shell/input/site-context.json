@@ -1,0 +1,31 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "JavaScript storefront",
+      "canonical_urls": [
+        "https://shop.example.invalid/"
+      ],
+      "description": "A storefront whose product content is rendered in the browser.",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [],
+      "language": "en",
+      "links": [],
+      "main_text": "",
+      "normalized_content_sha256": "c669f13ea30c8dd4c7a9df9ba22bc3c6f6813fda5a94179176e6941e77bc1fe0",
+      "redirect_history": [],
+      "requested_url": "https://shop.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "095554dc273ee54916add77410a902372c514bfe50c8422c5deb28f9a8e244d2",
+      "status_code": 200,
+      "structured_data": [],
+      "title": "JavaScript storefront",
+      "url": "https://shop.example.invalid/"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://shop.example.invalid/"
+}

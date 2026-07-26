@@ -1,0 +1,126 @@
+{
+  "analyzed_page_count": 1,
+  "category_scores": [
+    {
+      "applicable_weight": 4.0,
+      "category": "crawlability",
+      "fail_count": 0,
+      "pass_count": 2,
+      "score": 100.0,
+      "unknown_count": 1,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 9.0,
+      "category": "indexability",
+      "fail_count": 1,
+      "pass_count": 2,
+      "score": 72.2,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 6.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 5,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 8.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 4,
+      "score": 96.9,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 4.0,
+      "category": "structured_data",
+      "fail_count": 0,
+      "pass_count": 1,
+      "score": 87.5,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 3.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 1,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 6.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 3,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    }
+  ],
+  "critical_blocker_ids": [],
+  "issue_groups": [
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://local.example.invalid/facility"
+      ],
+      "message": "The page declares multiple canonical URLs",
+      "rule_id": "canonical.single",
+      "severity": "high"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://local.example.invalid/facility"
+      ],
+      "message": "The canonical URL points to another host",
+      "rule_id": "canonical.same_host",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://local.example.invalid/facility"
+      ],
+      "message": "The page has multiple H1 headings",
+      "rule_id": "structure.h1_single",
+      "severity": "low"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://local.example.invalid/facility"
+      ],
+      "message": "No structured metadata was detected",
+      "rule_id": "structured_data.present",
+      "severity": "low"
+    }
+  ],
+  "page_count": 1,
+  "radar": {
+    "consistency": 100.0,
+    "crawlability": 100.0,
+    "extractability": 96.9,
+    "indexability": 72.2,
+    "links": 100.0,
+    "metadata": 100.0,
+    "structured_data": 87.5
+  }
+}

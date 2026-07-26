@@ -1,0 +1,49 @@
+{
+  "minimum_capture_sizes": {
+    "large_101_plus": 1,
+    "medium_21_100": 3,
+    "single_page": 2,
+    "small_2_20": 3
+  },
+  "minimum_languages": {
+    "en": 2,
+    "ja": 6
+  },
+  "minimum_regression_targets": {
+    "authority": 2,
+    "canonical": 2,
+    "duplicates": 2,
+    "encoding": 2,
+    "extractability": 2,
+    "headings": 2,
+    "links": 2,
+    "metadata": 2,
+    "redirects": 2,
+    "robots": 2,
+    "sitemap": 2,
+    "structured_data": 2
+  },
+  "minimum_rendering_modes": {
+    "csr": 2,
+    "hybrid": 1,
+    "ssr": 2,
+    "static": 2
+  },
+  "minimum_site_types": {
+    "corporate": 2,
+    "ecommerce": 2,
+    "faq": 1,
+    "local_business": 1,
+    "media": 2,
+    "saas": 1
+  },
+  "minimum_structured_data_states": {
+    "broken": 2,
+    "embedded": 1,
+    "json_ld": 4,
+    "mixed": 1,
+    "none": 2
+  },
+  "schema_version": "1.0",
+  "target_case_count": 12
+}

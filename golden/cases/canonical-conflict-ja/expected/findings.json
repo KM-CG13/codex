@@ -1,0 +1,716 @@
+[
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_author:8278df86cea30517",
+    "message": "Not applicable: authority.article_author",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_date:a00bae1333ab65a7",
+    "message": "Not applicable: authority.article_date",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://local.example.invalid/facility"
+          ],
+          "value": "3f6ecb16ce9f9fc02c328e96727cd89c2bb3a7ea4925524028075887fb5fb017"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:30abc7fd59b14eaf",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://local.example.invalid/facility"
+          ],
+          "value": "地域施設の会議室、交流スペース、展示区画の利用条件と予約時の確認事項を案内します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:62a919b1a5e23ab6",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://local.example.invalid/facility"
+          ],
+          "value": "地域施設の利用案内"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:73d099003822f805",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "0 or 1",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:82c15ed5adbc1b24",
+    "message": "Passed: http.redirect_chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:f5ac6266b56d9093",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "AI crawler availability remains unknown.",
+    "category": "crawlability",
+    "confidence": 0.0,
+    "evidence": [
+      {
+        "expected": "readable robots.txt",
+        "source": "robots.txt"
+      }
+    ],
+    "finding_id": "robots.available:19c9daeb87d80375",
+    "message": "robots.txt could not be evaluated",
+    "rule_id": "robots.available",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "unknown",
+    "technical_impact": "Crawler-specific access rules could not be confirmed.",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 0.0,
+    "evidence": [
+      {
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:96191ca04afb1552",
+    "message": "The page was not found in a discovered sitemap",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Add the canonical URL to the appropriate XML sitemap."
+    },
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "unknown",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 272,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:84b123cf1b46a279",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 272,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:b91298a37a6f9bf3",
+    "message": "Passed: content.main_text_depth",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:c45488caf4e6dbfe",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=utf-8",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:9f2c8c2cf9b850b5",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "地域施設の利用案内",
+          "予約前の確認事項"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:bae5e779f156b8a7",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "actual": [
+          "地域施設の利用案内",
+          "予約前の確認事項"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:00e8521883da48fe",
+    "message": "The page has multiple H1 headings",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://local.example.invalid/facility",
+          "https://mirror.example.invalid/facility"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:990f360e4b7ccee3",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://local.example.invalid/facility",
+          "https://mirror.example.invalid/facility"
+        ],
+        "expected": "same host as local.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:de25ae0d24db36ff",
+    "message": "The canonical URL points to another host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://local.example.invalid/facility",
+          "https://mirror.example.invalid/facility"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:e58cdd1076f2fd72",
+    "message": "The page declares multiple canonical URLs",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "high",
+    "status": "fail",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:49e8db43b9a57d35",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:fe6ccb017e1b6fff",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:1bfdbfb75673e87d",
+    "message": "Not applicable: links.incoming",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Link to the page from a relevant index or topic page."
+    },
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "not_applicable",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "地域施設の会議室、交流スペース、展示区画の利用条件と予約時の確認事項を案内します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:1a21df46d953d4c2",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 41,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:bf5d6c7f4747b439",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:f2571a621e86d0ec",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "地域施設の利用案内",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:990a18d08cd19fa7",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 9,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:3e1aaf9e6311c3d1",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:bd33581e6607b7b5",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:5366904db52bee16",
+    "message": "No structured metadata was detected",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://local.example.invalid/facility",
+    "weight": 1.0
+  }
+]

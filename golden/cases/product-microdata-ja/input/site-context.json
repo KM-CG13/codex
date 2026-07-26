@@ -1,0 +1,59 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "軽量ワークチェアの商品情報 軽量ワークチェア 長時間の事務作業を支えるため、背面の通気性と座面の調整範囲を重視した椅子です。 素材再生ポリエステルとアルミニウム 保証通常利用で三年間 組み立て付属工具を使って約二十分 在庫状況と配送予定日は注文確認画面で案内します。 利用環境の確認 机の高さ、床材、通路幅を事前に測り、設置後も安全に移動できることを確認してください。",
+      "canonical_urls": [
+        "https://store.example.invalid/products/light-chair"
+      ],
+      "description": "小規模オフィス向け軽量ワークチェアの素材、寸法、保証、配送条件を案内します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "軽量ワークチェア"
+        },
+        {
+          "level": 2,
+          "text": "利用環境の確認"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "軽量ワークチェア 長時間の事務作業を支えるため、背面の通気性と座面の調整範囲を重視した椅子です。 - 素材 - 再生ポリエステルとアルミニウム - 保証 - 通常利用で三年間 - 組み立て - 付属工具を使って約二十分 在庫状況と配送予定日は注文確認画面で案内します。 利用環境の確認 机の高さ、床材、通路幅を事前に測り、設置後も安全に移動できることを確認してください。 長時間の事務作業を支えるため、背面の通気性と座面の調整範囲を重視した椅子です。 - 素材 - 再生ポリエステルとアルミニウム - 保証 - 通常利用で三年間 - 組み立て - 付属工具を使って約二十分 在庫状況と配送予定日は注文確認画面で案内します。 机の高さ、床材、通路幅を事前に測り、設置後も安全に移動できることを確認してください。",
+      "normalized_content_sha256": "488156fd436adef1aac155eb69d206d49aca9da7103220e38605d96df1235b37",
+      "page_type": "Offer",
+      "redirect_history": [],
+      "requested_url": "https://store.example.invalid/products/light-chair",
+      "robots_directives": [],
+      "source_sha256": "721f57a993c35a6c9b4327b2fdda1408cc8d912744b294ab5d13a63080a2f0f3",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": [
+            {
+              "@context": "https://schema.org",
+              "@type": "Product",
+              "description": "長時間の事務作業を支えるため、背面の通気性と座面の調整範囲を重視した椅子です。",
+              "name": "軽量ワークチェア",
+              "offers": {
+                "@type": "Offer",
+                "availability": "https://schema.org/InStock",
+                "price": "24800",
+                "priceCurrency": "JPY"
+              }
+            }
+          ],
+          "syntax": "microdata"
+        }
+      ],
+      "title": "軽量ワークチェアの商品情報",
+      "url": "https://store.example.invalid/products/light-chair"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://store.example.invalid/products/light-chair"
+}

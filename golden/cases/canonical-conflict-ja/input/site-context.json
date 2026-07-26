@@ -1,0 +1,49 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "地域施設の利用案内 地域施設の利用案内 予約前の確認事項 施設は会議、地域活動、小規模な展示に利用できます。用途ごとに利用可能な時間帯と設備が異なります。 申し込みの流れ 希望日時、利用人数、必要設備を整理し、空き状況を確認してから申し込みます。 当日の利用 受付で予約内容を確認し、終了後は備品を元の位置へ戻してください。",
+      "canonical_urls": [
+        "https://local.example.invalid/facility",
+        "https://mirror.example.invalid/facility"
+      ],
+      "description": "地域施設の会議室、交流スペース、展示区画の利用条件と予約時の確認事項を案内します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "地域施設の利用案内"
+        },
+        {
+          "level": 1,
+          "text": "予約前の確認事項"
+        },
+        {
+          "level": 2,
+          "text": "申し込みの流れ"
+        },
+        {
+          "level": 2,
+          "text": "当日の利用"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "地域施設の利用案内 予約前の確認事項 施設は会議、地域活動、小規模な展示に利用できます。用途ごとに利用可能な時間帯と設備が異なります。 申し込みの流れ 希望日時、利用人数、必要設備を整理し、空き状況を確認してから申し込みます。 当日の利用 受付で予約内容を確認し、終了後は備品を元の位置へ戻してください。 施設は会議、地域活動、小規模な展示に利用できます。用途ごとに利用可能な時間帯と設備が異なります。 希望日時、利用人数、必要設備を整理し、空き状況を確認してから申し込みます。 受付で予約内容を確認し、終了後は備品を元の位置へ戻してください。",
+      "normalized_content_sha256": "3f6ecb16ce9f9fc02c328e96727cd89c2bb3a7ea4925524028075887fb5fb017",
+      "redirect_history": [],
+      "requested_url": "https://local.example.invalid/facility",
+      "robots_directives": [],
+      "source_sha256": "1d0b591ddbd26681ef166ea1ac9a203198d1a8cfa159e747299b5c07f14df3dc",
+      "status_code": 200,
+      "structured_data": [],
+      "title": "地域施設の利用案内",
+      "url": "https://local.example.invalid/facility"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://local.example.invalid/facility"
+}

@@ -1,0 +1,101 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "author": "Example株式会社",
+      "body_text": "勤怠管理サービスの導入ガイド { \"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"勤怠管理サービスの導入ガイド\", \"datePublished\": \"2026-07-01\", \"author\": {\"@type\": \"Organization\", \"name\": \"Example株式会社\"} } ホーム料金 勤怠管理サービスの導入ガイド 勤怠管理サービスを導入すると、出退勤の記録、集計、申請、承認を一つの仕組みにまとめられます。 最初に現在の業務手順を整理し、従業員数、勤務形態、必要な連携機能を明確にします。 選定時に確認する項目 料金だけではなく、打刻方法、権限管理、サポート、データ出力、既存システムとの連携を確認します。 試用期間中に実際の担当者と従業員が操作し、日々の作業を無理なく続けられるかを検証することが重要です。 導入後は運用責任者を決め、問い合わせ先と例外時の処理方法を社内で共有します。",
+      "canonical_urls": [
+        "https://example.com/guide"
+      ],
+      "description": "中小企業向けに勤怠管理サービスの選び方と導入手順を解説します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "勤怠管理サービスの導入ガイド"
+        },
+        {
+          "level": 2,
+          "text": "選定時に確認する項目"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "ホーム",
+          "url": "https://example.com/"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "料金",
+          "url": "https://example.com/pricing"
+        }
+      ],
+      "main_text": "勤怠管理サービスの導入ガイド 勤怠管理サービスを導入すると、出退勤の記録、集計、申請、承認を一つの仕組みにまとめられます。 最初に現在の業務手順を整理し、従業員数、勤務形態、必要な連携機能を明確にします。 選定時に確認する項目 料金だけではなく、打刻方法、権限管理、サポート、データ出力、既存システムとの連携を確認します。 試用期間中に実際の担当者と従業員が操作し、日々の作業を無理なく続けられるかを検証することが重要です。 導入後は運用責任者を決め、問い合わせ先と例外時の処理方法を社内で共有します。",
+      "normalized_content_sha256": "9595ca5703feea07e0b19446a0c05d11733b4d3b06936f0afac3e3489d1d4046",
+      "page_type": "Article",
+      "published_at": "2026-07-01",
+      "redirect_history": [],
+      "requested_url": "https://example.com/guide",
+      "robots_directives": [],
+      "source_sha256": "8223074355a4e4cb785f934dd86e6b54f1d3889ae4cd429f5b98191b0a848205",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "Example株式会社"
+            },
+            "datePublished": "2026-07-01",
+            "headline": "勤怠管理サービスの導入ガイド"
+          },
+          "syntax": "json-ld"
+        },
+        {
+          "data": [
+            {
+              "@id": "https://example.com/guide",
+              "http://ogp.me/ns#type": [
+                {
+                  "@value": "article"
+                }
+              ],
+              "http://ogp.me/ns/article#published_time": [
+                {
+                  "@value": "2026-07-01"
+                }
+              ]
+            }
+          ],
+          "syntax": "rdfa"
+        },
+        {
+          "data": [
+            {
+              "@context": {
+                "article": "http://ogp.me/ns/article#",
+                "og": "http://ogp.me/ns#"
+              },
+              "@type": "article",
+              "article:published_time": "2026-07-01"
+            }
+          ],
+          "syntax": "opengraph"
+        }
+      ],
+      "title": "勤怠管理サービスの導入ガイド",
+      "url": "https://example.com/guide"
+    }
+  ],
+  "sitemap_urls": [],
+  "start_url": "https://example.com/guide"
+}
