@@ -1,0 +1,1478 @@
+[
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_author:edb1831504415da8",
+    "message": "Not applicable: authority.article_author",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_author:134d774e4e16c380",
+    "message": "Not applicable: authority.article_author",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_date:ad87d5dbbb9575b6",
+    "message": "Not applicable: authority.article_date",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_date:620d6934fe8e05b1",
+    "message": "Not applicable: authority.article_date",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/"
+          ],
+          "value": "64788d3035bac5e4303cd978f497ae265ca42fd44687cf19123d40b8d575a6c3"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:b34268772974cf72",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/final"
+          ],
+          "value": "d4db9221aabbba346ed1e2929a8246eab073429de3b24b270f1eaa9bba079886"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:d4ae934cfc663fa8",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/"
+          ],
+          "value": "旧システム移行案内の目的、内容、利用条件を説明します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:8b1bbed5d2494bb1",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/final"
+          ],
+          "value": "移行後の案内の目的、内容、利用条件を説明します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:eb2b11726bc5fa98",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/"
+          ],
+          "value": "旧システム移行案内"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:2550b51cbc7c7b89",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://legacy.example.invalid/final"
+          ],
+          "value": "移行後の案内"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:8bfe754446d90106",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "0 or 1",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:955303000355af20",
+    "message": "Passed: http.redirect_chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 2,
+        "expected": "0 or 1",
+        "note": "https://legacy.example.invalid/before -> https://legacy.example.invalid/middle",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:dd5d75eb2800f596",
+    "message": "The page uses a long redirect chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:89ea2125dc8ebfc1",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:11060894e709eb6d",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "The page may not be crawled for Google Search and its AI search features.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "allowed": true,
+          "user_agent": "Googlebot"
+        },
+        "expected": {
+          "allowed": true
+        },
+        "source": "https://legacy.example.invalid/robots.txt"
+      }
+    ],
+    "finding_id": "robots.googlebot:fa68ab914152d5ce",
+    "message": "Googlebot is allowed",
+    "rule_id": "robots.googlebot",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "robots.txt allows Googlebot for this URL.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page may not be crawled for Google Search and its AI search features.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "allowed": true,
+          "user_agent": "Googlebot"
+        },
+        "expected": {
+          "allowed": true
+        },
+        "source": "https://legacy.example.invalid/robots.txt"
+      }
+    ],
+    "finding_id": "robots.googlebot:bd28ca08c712a0f5",
+    "message": "Googlebot is allowed",
+    "rule_id": "robots.googlebot",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "robots.txt allows Googlebot for this URL.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page may not be eligible for content inclusion in ChatGPT search summaries.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "allowed": true,
+          "user_agent": "OAI-SearchBot"
+        },
+        "expected": {
+          "allowed": true
+        },
+        "source": "https://legacy.example.invalid/robots.txt"
+      }
+    ],
+    "finding_id": "robots.oai_searchbot:32c13ad464d5c4ff",
+    "message": "OAI-SearchBot is allowed",
+    "rule_id": "robots.oai_searchbot",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "robots.txt allows OAI-SearchBot for this URL.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page may not be eligible for content inclusion in ChatGPT search summaries.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "allowed": true,
+          "user_agent": "OAI-SearchBot"
+        },
+        "expected": {
+          "allowed": true
+        },
+        "source": "https://legacy.example.invalid/robots.txt"
+      }
+    ],
+    "finding_id": "robots.oai_searchbot:9e5fd54816480980",
+    "message": "OAI-SearchBot is allowed",
+    "rule_id": "robots.oai_searchbot",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "robots.txt allows OAI-SearchBot for this URL.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": true,
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:68059abbd7d9d12b",
+    "message": "The page appears in a discovered sitemap",
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": true,
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:92a3da4f0c3d79b6",
+    "message": "The page appears in a discovered sitemap",
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 57,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:a120ed4983558495",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 35,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:6d126d4bb0edd0ed",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "actual": 57,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:b972e9d8f9ae7d2f",
+    "message": "The extracted main text is short",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "actual": 35,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:5bb5be894dee9e82",
+    "message": "The extracted main text is short",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:beda791a5c8a8639",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:430bdc75000a6bcd",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=Shift_JIS",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:90303722c4e20fe8",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=utf-8",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:c9cfe5f5f1be06cb",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "旧システム移行案内"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:b846ab081026bb1e",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "移行後の案内"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:eccf13ccb4fe1bf4",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "旧システム移行案内"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:a241b3fb8df238e7",
+    "message": "Passed: structure.h1_single",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "移行後の案内"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:45538dbe13a0c505",
+    "message": "Passed: structure.h1_single",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:320e2b77d745dbbc",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/final"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:0cf4ada276aea07c",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/"
+        ],
+        "expected": "same host as legacy.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:5261021b33ffc61c",
+    "message": "Passed: canonical.same_host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/final"
+        ],
+        "expected": "same host as legacy.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:c347d5f2eec23bf1",
+    "message": "Passed: canonical.same_host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:6f7bcc8994631ef3",
+    "message": "Passed: canonical.single",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://legacy.example.invalid/final"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:ab8f887a7ecd5317",
+    "message": "Passed: canonical.single",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:7dba0fd6d2676069",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:e977ccb1a726a13a",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:51b6e751010a7c72",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:b3a283e1765da63c",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:ed2af9a015c0d9e8",
+    "message": "Not applicable: links.incoming",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Link to the page from a relevant index or topic page."
+    },
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "not_applicable",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 1,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:2f2b71349d01ff5e",
+    "message": "The page has incoming internal links",
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "旧システム移行案内の目的、内容、利用条件を説明します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:10e40cbe7b1332b0",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "移行後の案内の目的、内容、利用条件を説明します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:89eb588fff74c594",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 27,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:b9ec98d94e473b88",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 24,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:0ff262a8b11bd111",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:4ff9f049e3fa47f6",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:4f3df28b9610dbd4",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "旧システム移行案内",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:398e8cf95e699973",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "移行後の案内",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:e38fdb9d0228fdb2",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 9,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:148d30f4dfa3df0c",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 6,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:b9f5f2c0c6c13f58",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:863e163ad6b44d87",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:7bc4e76feb24aea6",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "json-ld"
+        ],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:51500a4f81fd9ddd",
+    "message": "Passed: structured_data.present",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://legacy.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "json-ld"
+        ],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:7554a2024ec4c811",
+    "message": "Passed: structured_data.present",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://legacy.example.invalid/final",
+    "weight": 1.0
+  }
+]

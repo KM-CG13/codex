@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "llmo-audit"
-version = "0.2.0"
+version = "0.4.0"
 description = "Deterministic LLM-readiness website audit core"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -24,6 +24,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+render = [
+  "playwright>=1.61,<2",
+]
 dev = [
   "hypothesis>=6.130,<7",
   "pytest>=8.3,<10",

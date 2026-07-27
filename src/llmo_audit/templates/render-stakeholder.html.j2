@@ -1,0 +1,56 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ t('sales.title') }}{% endblock %}
+{% block content %}
+<header>
+  <p class="muted">{{ t('sales.eyebrow') }}</p>
+  <h1>{{ t('sales.heading') }}</h1>
+  <div class="meta">
+    <span>{{ start_url }}</span>
+    <span>{{ t('selected_pages', count=selection.selected | length) }}</span>
+    <span>{{ browser_name }} {{ browser_version }}</span>
+  </div>
+</header>
+
+<section class="grid">
+  <div class="card">
+    <div class="metric">{{ summary.equivalent }}</div>
+    <div>{{ t('equivalent_count') }}</div>
+  </div>
+  <div class="card">
+    <div class="metric">{{ summary.changed }}</div>
+    <div>{{ t('changed_count') }}</div>
+  </div>
+  <div class="card">
+    <div class="metric">{{ summary.unknown }}</div>
+    <div>{{ t('unknown_count') }}</div>
+  </div>
+</section>
+
+<div class="panel">
+  <strong>{{ t('business_interpretation') }}</strong>
+  <p>{{ t('business_note') }}</p>
+</div>
+
+<h2>{{ t('priority_heading') }}</h2>
+{% if not priorities %}
+<div class="panel">{{ t('priority_empty') }}</div>
+{% endif %}
+{% for item in priorities[:15] %}
+<article class="card finding {% if item.visibility.value in ['error', 'rendered_less'] %}high{% else %}medium{% endif %}">
+  <span class="tag">{{ item.visibility | render_label }}</span>
+  <h3>{{ item.url }}</h3>
+  {% if item.main_text_delta_characters is not none %}
+  <p>{{ t('raw_chars') }}: {{ item.raw_main_text_characters }} ·
+    {{ t('rendered_chars') }}: {{ item.rendered_main_text_characters }} ·
+    {{ t('delta_chars') }}: {{ item.main_text_delta_characters }}</p>
+  {% endif %}
+  <p><strong>{{ t('next_action') }}:</strong>
+    {% if item.visibility.value in ['unknown', 'error'] %}
+    {{ t('action.unknown') }}
+    {% else %}
+    {{ t('action.changed') }}
+    {% endif %}
+  </p>
+</article>
+{% endfor %}
+{% endblock %}

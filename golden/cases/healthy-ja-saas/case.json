@@ -1,5 +1,5 @@
 {
-  "approved_engine_version": "0.2.0",
+  "approved_engine_version": "0.4.0",
   "approved_ruleset_version": "2026.07",
   "captured_at": "2026-07-26T00:00:00Z",
   "case_id": "healthy-ja-saas",
@@ -42,7 +42,7 @@
     "strip_tracking_parameters": true,
     "title_max_characters": 70,
     "title_min_characters": 5,
-    "user_agent": "LLMOAuditBot/0.2 (+https://example.invalid/llmo-audit)"
+    "user_agent": "LLMOAuditBot/0.4 (+https://example.invalid/llmo-audit)"
   },
   "source_kind": "synthetic",
   "source_url": "https://example.com/guide",

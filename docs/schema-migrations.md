@@ -23,6 +23,22 @@ llmo-audit export-schema --output .\schemas
 解析ルールの変更は`ruleset_version`、実装変更は`engine_version`で管理し、
 JSON構造が変わらない限り`schema_version`は変更しません。
 
+`local-bundle.schema.json`は解析出力ではなく、保存済み複数ページを読み込む入力契約です。
+`schema-index.json`の`inputs`から参照できます。
+
+性能計測の入力条件と結果は`benchmark-policy.schema.json`および
+`benchmark-report.schema.json`で公開します。
+
+任意のブラウザ診断で追加される成果物は`optional_artifacts`に分離し、
+`render-manifest.schema.json`、`rendered-snapshot-record.schema.json`、
+`render-differences.schema.json`、`render-selection.schema.json`で公開します。
+これらが存在しない静的解析結果も完全な解析結果です。
+
+AIセマンティック補助のprovider非依存契約は、`semantic-request.schema.json`、
+`semantic-response.schema.json`、`semantic-overrides.schema.json`、
+`semantic-result.schema.json`で公開します。セマンティック成果物は静的Findingや
+score schemaから参照せず、独立した任意成果物として扱います。
+
 ## 移行方針
 
 1. 読み込み側は、同じMAJOR版の未知フィールドを無視できるようにします。

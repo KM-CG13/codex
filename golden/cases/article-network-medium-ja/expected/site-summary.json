@@ -1,0 +1,203 @@
+{
+  "analyzed_page_count": 21,
+  "category_scores": [
+    {
+      "applicable_weight": 315.0,
+      "category": "crawlability",
+      "fail_count": 1,
+      "pass_count": 102,
+      "score": 98.1,
+      "unknown_count": 0,
+      "warning_count": 2
+    },
+    {
+      "applicable_weight": 189.0,
+      "category": "indexability",
+      "fail_count": 0,
+      "pass_count": 84,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 126.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 105,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 168.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 84,
+      "score": 96.9,
+      "unknown_count": 0,
+      "warning_count": 21
+    },
+    {
+      "applicable_weight": 84.0,
+      "category": "structured_data",
+      "fail_count": 1,
+      "pass_count": 40,
+      "score": 95.8,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 76.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 18,
+      "score": 73.7,
+      "unknown_count": 0,
+      "warning_count": 20
+    },
+    {
+      "applicable_weight": 103.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 41,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 126.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 63,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    }
+  ],
+  "critical_blocker_ids": [
+    "robots.oai_searchbot:167803eb54189327"
+  ],
+  "issue_groups": [
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://articles.example.invalid/article-20"
+      ],
+      "message": "OAI-SearchBot is blocked by robots.txt",
+      "rule_id": "robots.oai_searchbot",
+      "severity": "critical"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://articles.example.invalid/article-20"
+      ],
+      "message": "Embedded structured data contains parsing errors",
+      "rule_id": "structured_data.parseable",
+      "severity": "high"
+    },
+    {
+      "affected_count": 10,
+      "affected_urls": [
+        "https://articles.example.invalid/article-01",
+        "https://articles.example.invalid/article-03",
+        "https://articles.example.invalid/article-05",
+        "https://articles.example.invalid/article-07",
+        "https://articles.example.invalid/article-09",
+        "https://articles.example.invalid/article-11",
+        "https://articles.example.invalid/article-13",
+        "https://articles.example.invalid/article-15",
+        "https://articles.example.invalid/article-17",
+        "https://articles.example.invalid/article-19"
+      ],
+      "message": "The article author is not identifiable",
+      "rule_id": "authority.article_author",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 10,
+      "affected_urls": [
+        "https://articles.example.invalid/article-01",
+        "https://articles.example.invalid/article-03",
+        "https://articles.example.invalid/article-05",
+        "https://articles.example.invalid/article-07",
+        "https://articles.example.invalid/article-09",
+        "https://articles.example.invalid/article-11",
+        "https://articles.example.invalid/article-13",
+        "https://articles.example.invalid/article-15",
+        "https://articles.example.invalid/article-17",
+        "https://articles.example.invalid/article-19"
+      ],
+      "message": "The article publication date is not identifiable",
+      "rule_id": "authority.article_date",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://articles.example.invalid/article-10"
+      ],
+      "message": "The page uses a long redirect chain",
+      "rule_id": "http.redirect_chain",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://articles.example.invalid/article-20"
+      ],
+      "message": "The page was not found in a discovered sitemap",
+      "rule_id": "sitemap.membership",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 21,
+      "affected_urls": [
+        "https://articles.example.invalid/",
+        "https://articles.example.invalid/article-01",
+        "https://articles.example.invalid/article-02",
+        "https://articles.example.invalid/article-03",
+        "https://articles.example.invalid/article-04",
+        "https://articles.example.invalid/article-05",
+        "https://articles.example.invalid/article-06",
+        "https://articles.example.invalid/article-07",
+        "https://articles.example.invalid/article-08",
+        "https://articles.example.invalid/article-09",
+        "https://articles.example.invalid/article-10",
+        "https://articles.example.invalid/article-11",
+        "https://articles.example.invalid/article-12",
+        "https://articles.example.invalid/article-13",
+        "https://articles.example.invalid/article-14",
+        "https://articles.example.invalid/article-15",
+        "https://articles.example.invalid/article-16",
+        "https://articles.example.invalid/article-17",
+        "https://articles.example.invalid/article-18",
+        "https://articles.example.invalid/article-19",
+        "https://articles.example.invalid/article-20"
+      ],
+      "message": "The extracted main text is short",
+      "rule_id": "content.main_text_depth",
+      "severity": "low"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://articles.example.invalid/article-20"
+      ],
+      "message": "No structured metadata was detected",
+      "rule_id": "structured_data.present",
+      "severity": "low"
+    }
+  ],
+  "page_count": 21,
+  "radar": {
+    "authority": 73.7,
+    "consistency": 100.0,
+    "crawlability": 98.1,
+    "extractability": 96.9,
+    "indexability": 100.0,
+    "links": 100.0,
+    "metadata": 100.0,
+    "structured_data": 95.8
+  }
+}

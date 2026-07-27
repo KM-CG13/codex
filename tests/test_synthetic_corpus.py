@@ -26,7 +26,7 @@ def _files(root: Path) -> dict[str, bytes]:
 def test_committed_synthetic_corpus_is_valid_and_safe() -> None:
     result = check_golden_corpus(CORPUS)
 
-    assert len(result.cases) == len(CASES) == 7
+    assert len(result.cases) == len(CASES) == 12
     assert result.passed
     assert {case.case_id for case in result.cases} == {definition.case_id for definition in CASES}
     for case in result.cases:
@@ -47,11 +47,12 @@ def test_synthetic_corpus_generation_is_byte_reproducible(tmp_path: Path) -> Non
     assert _files(regenerated) == _files(CORPUS)
 
 
-def test_synthetic_corpus_coverage_is_measured_without_claiming_completion() -> None:
+def test_synthetic_corpus_meets_the_current_coverage_policy() -> None:
     policy = load_coverage_policy(REPOSITORY / "golden" / "corpus-policy.json")
     report = build_coverage_report(REPOSITORY / "golden", policy)
 
-    assert report.total_cases == 7
+    assert report.total_cases == 12
     assert report.target_case_count == 12
-    assert report.case_gap == 5
-    assert not report.meets_policy
+    assert report.case_gap == 0
+    assert report.meets_policy
+    assert report.classification_gaps == {}

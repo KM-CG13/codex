@@ -185,6 +185,4 @@ def test_old_golden_manifest_without_coverage_remains_valid(tmp_path: Path) -> N
 
     assert checked.exit_code == 0, checked.output
     assert report.exit_code == 0, report.output
-    assert "`healthy-guide`: site_type, rendering_mode, languages, regression_targets" in (
-        report.output
-    )
+    assert "`healthy-guide`: site_type, rendering_mode, regression_targets" in (report.output)

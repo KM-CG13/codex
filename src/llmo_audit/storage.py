@@ -27,13 +27,26 @@ class OutputStore:
         self.root.mkdir(parents=True, exist_ok=True)
         self.snapshots_dir.mkdir(parents=True, exist_ok=True)
 
-    def save_snapshot(self, body: bytes) -> tuple[str, str]:
+    def _save_content_addressed(
+        self,
+        body: bytes,
+        *,
+        directory_name: str,
+    ) -> tuple[str, str]:
         digest = hashlib.sha256(body).hexdigest()
-        destination = self.snapshots_dir / f"{digest}.html.gz"
+        directory = self.root / directory_name
+        directory.mkdir(parents=True, exist_ok=True)
+        destination = directory / f"{digest}.html.gz"
         if not destination.exists():
             destination.write_bytes(gzip.compress(body, compresslevel=9, mtime=0))
         relative = destination.relative_to(self.root).as_posix()
         return digest, relative
+
+    def save_snapshot(self, body: bytes) -> tuple[str, str]:
+        return self._save_content_addressed(body, directory_name="snapshots")
+
+    def save_rendered_snapshot(self, body: bytes) -> tuple[str, str]:
+        return self._save_content_addressed(body, directory_name="rendered-snapshots")
 
     def load_snapshot(self, relative_path: str) -> bytes:
         path = (self.root / relative_path).resolve()

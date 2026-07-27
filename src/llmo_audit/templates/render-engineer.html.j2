@@ -1,0 +1,71 @@
+{% extends "base.html.j2" %}
+{% block title %}{{ t('engineer.title') }}{% endblock %}
+{% block content %}
+<header>
+  <p class="muted">{{ t('engineer.eyebrow') }}</p>
+  <h1>{{ t('engineer.heading') }}</h1>
+  <div class="meta">
+    <span>{{ start_url }}</span>
+    <span>{{ t('selected_pages', count=selection.selected | length) }}</span>
+    <span>{{ browser_name }} {{ browser_version }}</span>
+  </div>
+</header>
+
+<h2>{{ t('selection_heading') }}</h2>
+<div class="panel">
+  <strong>{{ t('method') }}:</strong> <code>{{ selection.strategy }}</code>
+  <p class="muted">{{ t('selection_note') }}</p>
+</div>
+{% for candidate in selection.selected %}
+<article class="card finding low">
+  <a href="{{ candidate.url }}">{{ candidate.url }}</a>
+  <p>
+    {% for reason in candidate.reasons %}
+    <span class="tag">{{ reason | render_label }}</span>
+    {% endfor %}
+  </p>
+  <p class="muted">priority={{ candidate.priority }} ·
+    template=<code>{{ candidate.template_signature }}</code></p>
+</article>
+{% endfor %}
+
+<h2>{{ t('difference_heading') }}</h2>
+{% for item in differences %}
+<article class="card finding {% if item.visibility.value in ['error', 'rendered_less'] %}high{% else %}low{% endif %}">
+  <div>
+    <span class="tag">{{ item.outcome | render_label }}</span>
+    <span class="tag">{{ item.visibility | render_label }}</span>
+  </div>
+  <h3><a href="{{ item.url }}">{{ item.url }}</a></h3>
+  {% if item.visibility.value == 'equivalent' %}
+  <p>{{ t('no_difference') }}</p>
+  {% endif %}
+  <table class="evidence">
+    <tr><th>{{ t('raw_chars') }}</th><td>{{ t('characters', count=item.raw_main_text_characters) }}</td></tr>
+    {% if item.rendered_main_text_characters is not none %}
+    <tr><th>{{ t('rendered_chars') }}</th><td>{{ t('characters', count=item.rendered_main_text_characters) }}</td></tr>
+    <tr><th>{{ t('delta_chars') }}</th><td>{{ item.main_text_delta_characters }}</td></tr>
+    <tr><th>{{ t('title_changed') }}</th><td>{{ item.title_changed | yes_no }}</td></tr>
+    <tr><th>{{ t('headings_changed') }}</th><td>{{ item.headings_changed | yes_no }}</td></tr>
+    <tr><th>{{ t('structured_changed') }}</th><td>{{ item.structured_data_changed | yes_no }}</td></tr>
+    {% endif %}
+    {% if item.error_code %}<tr><th>{{ t('error_code') }}</th><td><code>{{ item.error_code }}</code></td></tr>{% endif %}
+  </table>
+  {% if item.uncertainty_reasons %}
+  <p><strong>{{ t('uncertainty') }}:</strong>
+    {% for reason in item.uncertainty_reasons %}
+    <span class="tag">{{ reason | render_label }}</span>
+    {% endfor %}
+  </p>
+  {% endif %}
+  {% if item.added_links %}
+  <p><strong>{{ t('links_added') }}:</strong></p>
+  <ul>{% for url in item.added_links %}<li><code>{{ url }}</code></li>{% endfor %}</ul>
+  {% endif %}
+  {% if item.removed_links %}
+  <p><strong>{{ t('links_removed') }}:</strong></p>
+  <ul>{% for url in item.removed_links %}<li><code>{{ url }}</code></li>{% endfor %}</ul>
+  {% endif %}
+</article>
+{% endfor %}
+{% endblock %}

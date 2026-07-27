@@ -1,0 +1,51 @@
+{
+  "approved_engine_version": "0.4.0",
+  "approved_ruleset_version": "2026.07",
+  "captured_at": "2026-07-26T00:00:00Z",
+  "case_id": "article-network-medium-ja",
+  "coverage": {
+    "capture_size": "medium_21_100",
+    "languages": [
+      "ja"
+    ],
+    "regression_targets": [
+      "authority",
+      "encoding",
+      "redirects",
+      "robots",
+      "sitemap",
+      "structured_data"
+    ],
+    "rendering_mode": "ssr",
+    "site_type": "media",
+    "structured_data_state": "broken"
+  },
+  "expected_findings_sha256": "0ab7d3a155c8a188dca7af3dd99797f7f4f1c13a266b65a4d6d6981918fc0f71",
+  "expected_summary_sha256": "47a271c744b79c95bca64dbae2006805eedcec4d858a276cf8b7d9d8a73928ea",
+  "intake_report_sha256": "69bc2cde74b1e21bb77dc408a4b27268c4028e8ada1f12cd21f2abe675c76e3c",
+  "notes": "21記事の権威性、文字コード、redirect、robots、壊れたJSON-LDを保護する。",
+  "schema_version": "1.1",
+  "settings": {
+    "crawl_delay_seconds": 0.25,
+    "description_max_characters": 180,
+    "include_subdomains": false,
+    "max_concurrency": 1,
+    "max_pages": 1000,
+    "max_redirects": 10,
+    "max_requests_per_host": 400,
+    "max_response_bytes": 5000000,
+    "min_main_text_characters": 200,
+    "obey_robots": true,
+    "report_locale": "ja",
+    "request_timeout_seconds": 20.0,
+    "retry_attempts": 2,
+    "retry_backoff_seconds": 0.5,
+    "strip_tracking_parameters": true,
+    "title_max_characters": 70,
+    "title_min_characters": 5,
+    "user_agent": "LLMOAuditBot/0.4 (+https://example.invalid/llmo-audit)"
+  },
+  "source_kind": "synthetic",
+  "source_url": "https://articles.example.invalid/",
+  "title": "中規模記事ネットワーク"
+}

@@ -1,0 +1,108 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "旧システム移行案内{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"旧システム移行案内\"}旧システム移行案内Shift_JISで保存された日本語本文を現在の抽出器で復元する検証ページです。移行後ページ",
+      "canonical_urls": [
+        "https://legacy.example.invalid/"
+      ],
+      "description": "旧システム移行案内の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=Shift_JIS"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "旧システム移行案内"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "移行後ページ",
+          "url": "https://legacy.example.invalid/final"
+        }
+      ],
+      "main_text": "旧システム移行案内 Shift_JISで保存された日本語本文を現在の抽出器で復元する検証ページです。 移行後ページ",
+      "normalized_content_sha256": "64788d3035bac5e4303cd978f497ae265ca42fd44687cf19123d40b8d575a6c3",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://legacy.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "7a219085e1a393111c726b2716ea82b7697c6c419875237cc858d9799bb08744",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "旧システム移行案内"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "旧システム移行案内",
+      "url": "https://legacy.example.invalid/"
+    },
+    {
+      "body_text": "移行後の案内{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"移行後の案内\"}移行後の案内複数段のredirect後に到達する最終文書を表します。",
+      "canonical_urls": [
+        "https://legacy.example.invalid/final"
+      ],
+      "description": "移行後の案内の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "移行後の案内"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "移行後の案内 複数段のredirect後に到達する最終文書を表します。",
+      "normalized_content_sha256": "d4db9221aabbba346ed1e2929a8246eab073429de3b24b270f1eaa9bba079886",
+      "page_type": "WebPage",
+      "redirect_history": [
+        {
+          "location": "https://legacy.example.invalid/middle",
+          "status_code": 301,
+          "url": "https://legacy.example.invalid/before"
+        },
+        {
+          "location": "https://legacy.example.invalid/final",
+          "status_code": 302,
+          "url": "https://legacy.example.invalid/middle"
+        }
+      ],
+      "requested_url": "https://legacy.example.invalid/before",
+      "robots_directives": [],
+      "source_sha256": "d2dbdbd8235a3cb90781deaa00b9738d2a1d4fcc79a0eb8d9f98936e07506574",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "移行後の案内"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "移行後の案内",
+      "url": "https://legacy.example.invalid/final"
+    }
+  ],
+  "robots_text": "User-agent: *\nAllow: /\n",
+  "robots_url": "https://legacy.example.invalid/robots.txt",
+  "sitemap_urls": [
+    "https://legacy.example.invalid/",
+    "https://legacy.example.invalid/final"
+  ],
+  "start_url": "https://legacy.example.invalid/"
+}

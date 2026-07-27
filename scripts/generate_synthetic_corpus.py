@@ -15,9 +15,15 @@ from llmo_audit.golden import (
     GoldenSourceKind,
     create_golden_case,
 )
-from llmo_audit.models import AnalysisManifest
+from llmo_audit.local_bundle import load_local_bundle
+from llmo_audit.models import AnalysisManifest, PageSnapshot, SiteContext
 from llmo_audit.storage import OutputStore
 from llmo_audit.version import ENGINE_VERSION, OUTPUT_SCHEMA_VERSION, RULESET_VERSION
+
+try:
+    from scripts.synthetic_bundles import BUNDLE_BUILDERS
+except ModuleNotFoundError:
+    from synthetic_bundles import BUNDLE_BUILDERS
 
 _CAPTURED_AT = datetime(2026, 7, 26, tzinfo=UTC)
 
@@ -26,12 +32,13 @@ _CAPTURED_AT = datetime(2026, 7, 26, tzinfo=UTC)
 class SyntheticCase:
     case_id: str
     title: str
-    fixture: str
+    fixture: str | None
     url: str
     site_type: GoldenSiteType
     rendering_mode: GoldenRenderingMode
     regression_targets: tuple[GoldenRegressionTarget, ...]
     notes: str
+    bundle_builder: str | None = None
 
 
 CASES = (
@@ -140,16 +147,101 @@ CASES = (
         ),
         notes="Article判定時の著者・公開日不足warningを保護する。",
     ),
+    SyntheticCase(
+        case_id="site-signals-small-ja",
+        title="小規模サイト横断診断",
+        fixture=None,
+        url="https://signals.example.invalid/",
+        site_type=GoldenSiteType.CORPORATE,
+        rendering_mode=GoldenRenderingMode.STATIC,
+        regression_targets=(
+            GoldenRegressionTarget.DUPLICATES,
+            GoldenRegressionTarget.LINKS,
+            GoldenRegressionTarget.REDIRECTS,
+            GoldenRegressionTarget.ROBOTS,
+            GoldenRegressionTarget.SITEMAP,
+        ),
+        notes="重複、broken link、孤立、redirect、robots、sitemap診断を保護する。",
+        bundle_builder="site_signals",
+    ),
+    SyntheticCase(
+        case_id="media-authority-small-ja",
+        title="小規模メディア権威性診断",
+        fixture=None,
+        url="https://news.example.invalid/",
+        site_type=GoldenSiteType.MEDIA,
+        rendering_mode=GoldenRenderingMode.SSR,
+        regression_targets=(
+            GoldenRegressionTarget.AUTHORITY,
+            GoldenRegressionTarget.DUPLICATES,
+            GoldenRegressionTarget.LINKS,
+            GoldenRegressionTarget.SITEMAP,
+            GoldenRegressionTarget.STRUCTURED_DATA,
+        ),
+        notes="複数記事の著者・公開日、孤立、重複、sitemap診断を保護する。",
+        bundle_builder="media_authority",
+    ),
+    SyntheticCase(
+        case_id="encoding-redirect-small-ja",
+        title="Shift_JISとredirect chain",
+        fixture=None,
+        url="https://legacy.example.invalid/",
+        site_type=GoldenSiteType.CORPORATE,
+        rendering_mode=GoldenRenderingMode.HYBRID,
+        regression_targets=(
+            GoldenRegressionTarget.ENCODING,
+            GoldenRegressionTarget.REDIRECTS,
+            GoldenRegressionTarget.ROBOTS,
+            GoldenRegressionTarget.STRUCTURED_DATA,
+        ),
+        notes="Shift_JIS本文、複数redirect、robots、JSON-LD抽出を保護する。",
+        bundle_builder="encoding_redirect",
+    ),
+    SyntheticCase(
+        case_id="topic-cluster-medium-ja",
+        title="中規模トピッククラスタ",
+        fixture=None,
+        url="https://cluster.example.invalid/",
+        site_type=GoldenSiteType.SAAS,
+        rendering_mode=GoldenRenderingMode.STATIC,
+        regression_targets=(
+            GoldenRegressionTarget.DUPLICATES,
+            GoldenRegressionTarget.LINKS,
+            GoldenRegressionTarget.SITEMAP,
+            GoldenRegressionTarget.STRUCTURED_DATA,
+        ),
+        notes="21ページのリンクグラフ、重複、孤立、sitemap、JSON-LDを保護する。",
+        bundle_builder="topic_cluster",
+    ),
+    SyntheticCase(
+        case_id="article-network-medium-ja",
+        title="中規模記事ネットワーク",
+        fixture=None,
+        url="https://articles.example.invalid/",
+        site_type=GoldenSiteType.MEDIA,
+        rendering_mode=GoldenRenderingMode.SSR,
+        regression_targets=(
+            GoldenRegressionTarget.AUTHORITY,
+            GoldenRegressionTarget.ENCODING,
+            GoldenRegressionTarget.REDIRECTS,
+            GoldenRegressionTarget.ROBOTS,
+            GoldenRegressionTarget.SITEMAP,
+            GoldenRegressionTarget.STRUCTURED_DATA,
+        ),
+        notes="21記事の権威性、文字コード、redirect、robots、壊れたJSON-LDを保護する。",
+        bundle_builder="article_network",
+    ),
 )
 
 
-def _write_analysis(case: SyntheticCase, fixture: Path, destination: Path) -> None:
+def _write_analysis_artifacts(
+    destination: Path,
+    *,
+    site: SiteContext,
+    snapshots: tuple[PageSnapshot, ...],
+    config: AuditConfig,
+) -> None:
     store = OutputStore(destination)
-    site, snapshots = load_local_html(fixture, url=case.url, output=store)
-    snapshots = tuple(
-        snapshot.model_copy(update={"fetched_at": _CAPTURED_AT}) for snapshot in snapshots
-    )
-    config = AuditConfig(max_pages=1)
     store.write_json("site-context.json", site)
     store.write_jsonl("snapshots.jsonl", snapshots)
     store.write_json(
@@ -168,6 +260,44 @@ def _write_analysis(case: SyntheticCase, fixture: Path, destination: Path) -> No
     )
 
 
+def _write_analysis(case: SyntheticCase, fixture: Path, destination: Path) -> None:
+    store = OutputStore(destination)
+    site, snapshots = load_local_html(fixture, url=case.url, output=store)
+    snapshots = tuple(
+        snapshot.model_copy(update={"fetched_at": _CAPTURED_AT}) for snapshot in snapshots
+    )
+    _write_analysis_artifacts(
+        destination,
+        site=site,
+        snapshots=snapshots,
+        config=AuditConfig(max_pages=1),
+    )
+
+
+def _write_bundle_analysis(
+    case: SyntheticCase,
+    source: Path,
+    destination: Path,
+) -> None:
+    if case.bundle_builder is None:
+        raise ValueError(f"Missing bundle builder for {case.case_id}")
+    manifest = BUNDLE_BUILDERS[case.bundle_builder](source)
+    config = AuditConfig(max_pages=1_000)
+    output = OutputStore(destination)
+    site, snapshots = load_local_bundle(
+        manifest,
+        output=output,
+        config=config,
+        captured_at=_CAPTURED_AT,
+    )
+    _write_analysis_artifacts(
+        destination,
+        site=site,
+        snapshots=snapshots,
+        config=config,
+    )
+
+
 def generate(output: Path) -> None:
     output = output.resolve()
     if output.exists() and any(output.iterdir()):
@@ -179,7 +309,14 @@ def generate(output: Path) -> None:
         temporary_root = Path(temporary)
         for case in CASES:
             analysis = temporary_root / case.case_id
-            _write_analysis(case, fixtures / case.fixture, analysis)
+            if case.fixture is not None:
+                _write_analysis(case, fixtures / case.fixture, analysis)
+            else:
+                _write_bundle_analysis(
+                    case,
+                    temporary_root / f"{case.case_id}-source",
+                    analysis,
+                )
             create_golden_case(
                 analysis,
                 output / case.case_id,

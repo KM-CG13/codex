@@ -1,0 +1,9 @@
+{
+  "max_artifact_mb": 256.0,
+  "max_median_seconds": 120.0,
+  "max_peak_memory_mb": 1024.0,
+  "page_count": 101,
+  "repeats": 2,
+  "require_deterministic": true,
+  "schema_version": "1.0"
+}

@@ -1,0 +1,141 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "合成ニュース一覧{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"name\": \"合成ニュース一覧\"}合成ニュース一覧検証用の記事を分類し、公開日と責任主体を確認できる一覧です。記事一",
+      "canonical_urls": [
+        "https://news.example.invalid/"
+      ],
+      "description": "合成ニュース一覧の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "合成ニュース一覧"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "記事一",
+          "url": "https://news.example.invalid/article-one"
+        }
+      ],
+      "main_text": "合成ニュース一覧 検証用の記事を分類し、公開日と責任主体を確認できる一覧です。 記事一",
+      "normalized_content_sha256": "f111112cce5becd2815c96fa607f817cac6f11c65324b69ef1cd03a78d8589c6",
+      "page_type": "CollectionPage",
+      "redirect_history": [],
+      "requested_url": "https://news.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "29c1d3b4cb57aae2b8d2e8245abccc16971795a1b6b4b95b0ec5d07ef8e5d6d2",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "合成ニュース一覧"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "合成ニュース一覧",
+      "url": "https://news.example.invalid/"
+    },
+    {
+      "body_text": "運用改善の記事{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"運用改善の記事\"}運用改善の記事運用手順を観察し、担当者と検証条件を明確にする方法を説明します。",
+      "canonical_urls": [
+        "https://news.example.invalid/article-one"
+      ],
+      "description": "運用改善の記事の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "運用改善の記事"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "運用改善の記事 運用手順を観察し、担当者と検証条件を明確にする方法を説明します。",
+      "normalized_content_sha256": "d2d4b40a574aa39820d3480383ebdad25c9231d91dae70f358afeb164f43e73e",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://news.example.invalid/article-one",
+      "robots_directives": [],
+      "source_sha256": "5988c448ff4c0347d204b072e77a0037a05021892e928e766375e85198793635",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "運用改善の記事"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "運用改善の記事",
+      "url": "https://news.example.invalid/article-one"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "更新計画の記事{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"更新計画の記事\"}更新計画の記事変更範囲を小さく分け、確認結果を記録しながら更新する方法を説明します。",
+      "canonical_urls": [
+        "https://news.example.invalid/article-two"
+      ],
+      "description": "更新計画の記事の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "更新計画の記事"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "更新計画の記事 変更範囲を小さく分け、確認結果を記録しながら更新する方法を説明します。",
+      "normalized_content_sha256": "a8dde9d638d56dbd9ec7aea550be3c267f78a8e46f35c7450022c8827784417c",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://news.example.invalid/article-two",
+      "robots_directives": [],
+      "source_sha256": "631227bb24539a5a91ce4e71b76b6da238f1968541bb33a9d4472108fe40bff1",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "更新計画の記事"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "更新計画の記事",
+      "url": "https://news.example.invalid/article-two"
+    }
+  ],
+  "sitemap_urls": [
+    "https://news.example.invalid/",
+    "https://news.example.invalid/article-one"
+  ],
+  "start_url": "https://news.example.invalid/"
+}

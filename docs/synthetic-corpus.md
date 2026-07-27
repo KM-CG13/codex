@@ -3,7 +3,7 @@
 外部サイトの権利・機密性に依存せず、抽出器と静的ルールの回帰を継続的に検出するため、
 再配布可能な合成ケースを`golden/cases/`へ保存しています。
 
-## 初期ケース
+## コーパスケース
 
 | case ID | 主な目的 | 言語 | 描画分類 |
 |---|---|---|---|
@@ -14,6 +14,11 @@
 | `product-microdata-ja` | Product・Offer microdata | ja | ssr |
 | `canonical-conflict-ja` | 複数canonical、別host canonical、複数H1 | ja | static |
 | `article-missing-author-en` | Articleの著者・公開日不足 | en | hybrid |
+| `site-signals-small-ja` | 重複、broken link、孤立、redirect、robots、sitemap | ja | static |
+| `media-authority-small-ja` | 複数記事の著者・公開日、孤立、sitemap | ja | ssr |
+| `encoding-redirect-small-ja` | Shift_JIS、redirect chain、robots | ja | hybrid |
+| `topic-cluster-medium-ja` | 21ページのリンク、重複、孤立、sitemap | ja | static |
+| `article-network-medium-ja` | 21記事の権威性、文字コード、redirect、壊れたJSON-LD | ja | ssr |
 
 各ケースには次が含まれます。
 
@@ -37,17 +42,6 @@
 確認します。固定取得時刻、content-addressed snapshot、gzipの固定mtimeにより再生成性を
 維持します。
 
-## 現在の不足
-
-初期コーパスは`7 / 12`ケースです。単一ページを意図的に小さく始めているため、次の領域は
-未充足としてレポートに残ります。
-
-- 複数ページの小・中・大規模capture
-- 重複title・description・本文
-- 内部リンク、孤立ページ、broken link
-- redirect chain
-- robots.txtとsitemap
-- 文字コード差異
-
-これらは単一HTMLへ形だけ追加せず、次段階のローカル複数ページ入力で、site-level診断を
-実際に発生させるケースとして追加します。
+現在は単一ページ7件、小規模bundle 3件、中規模bundle 2件の合計12件です。
+`golden/corpus-policy.json`の最低条件をすべて満たしています。101ページ以上の大規模入力は
+常時実行するゴールデンコーパスへ含めず、実行時間とmemoryを測る性能試験として分離します。

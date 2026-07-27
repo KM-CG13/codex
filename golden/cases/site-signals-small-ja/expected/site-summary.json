@@ -1,0 +1,200 @@
+{
+  "analyzed_page_count": 3,
+  "category_scores": [
+    {
+      "applicable_weight": 60.0,
+      "category": "crawlability",
+      "fail_count": 2,
+      "pass_count": 16,
+      "score": 85.0,
+      "unknown_count": 0,
+      "warning_count": 2
+    },
+    {
+      "applicable_weight": 36.0,
+      "category": "indexability",
+      "fail_count": 0,
+      "pass_count": 16,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 24.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 20,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 32.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 16,
+      "score": 96.9,
+      "unknown_count": 0,
+      "warning_count": 4
+    },
+    {
+      "applicable_weight": 16.0,
+      "category": "structured_data",
+      "fail_count": 0,
+      "pass_count": 4,
+      "score": 87.5,
+      "unknown_count": 0,
+      "warning_count": 4
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 18.0,
+      "category": "links",
+      "fail_count": 1,
+      "pass_count": 5,
+      "score": 77.8,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 24.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 6,
+      "score": 75.0,
+      "unknown_count": 0,
+      "warning_count": 6
+    }
+  ],
+  "critical_blocker_ids": [
+    "robots.oai_searchbot:9c23b3eb432c43a4"
+  ],
+  "issue_groups": [
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "OAI-SearchBot is blocked by robots.txt",
+      "rule_id": "robots.oai_searchbot",
+      "severity": "critical"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/broken"
+      ],
+      "message": "The page does not return a successful final HTTP status",
+      "rule_id": "http.status",
+      "severity": "high"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/"
+      ],
+      "message": "The page links to a broken internal URL",
+      "rule_id": "links.broken_internal",
+      "severity": "high"
+    },
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://signals.example.invalid/final",
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "Multiple URLs contain the same extracted main content",
+      "rule_id": "consistency.duplicate_content",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://signals.example.invalid/final",
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "Multiple pages use the same meta description",
+      "rule_id": "consistency.duplicate_description",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://signals.example.invalid/final",
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "Multiple pages use the same title",
+      "rule_id": "consistency.duplicate_title",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/final"
+      ],
+      "message": "The page uses a long redirect chain",
+      "rule_id": "http.redirect_chain",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "The page appears to be orphaned",
+      "rule_id": "links.incoming",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "The page was not found in a discovered sitemap",
+      "rule_id": "sitemap.membership",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 4,
+      "affected_urls": [
+        "https://signals.example.invalid/",
+        "https://signals.example.invalid/broken",
+        "https://signals.example.invalid/final",
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "The extracted main text is short",
+      "rule_id": "content.main_text_depth",
+      "severity": "low"
+    },
+    {
+      "affected_count": 4,
+      "affected_urls": [
+        "https://signals.example.invalid/",
+        "https://signals.example.invalid/broken",
+        "https://signals.example.invalid/final",
+        "https://signals.example.invalid/orphan"
+      ],
+      "message": "No structured metadata was detected",
+      "rule_id": "structured_data.present",
+      "severity": "low"
+    }
+  ],
+  "page_count": 4,
+  "radar": {
+    "consistency": 75.0,
+    "crawlability": 85.0,
+    "extractability": 96.9,
+    "indexability": 100.0,
+    "links": 77.8,
+    "metadata": 100.0,
+    "structured_data": 87.5
+  }
+}

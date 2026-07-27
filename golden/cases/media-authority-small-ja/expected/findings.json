@@ -1,0 +1,2107 @@
+[
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_author:3464447f90233d03",
+    "message": "Not applicable: authority.article_author",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "expected": "identified author",
+        "source": "page.author"
+      }
+    ],
+    "finding_id": "authority.article_author:95e18257ba028539",
+    "message": "The article author is not identifiable",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Readers and AI systems have less provenance for the content.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "合成編集部",
+        "expected": "identified author",
+        "source": "page.author"
+      }
+    ],
+    "finding_id": "authority.article_author:95d4f74134e9e436",
+    "message": "Passed: authority.article_author",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Identify the responsible author or organization."
+    },
+    "rule_id": "authority.article_author",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The article does not expose clear authorship metadata.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [],
+    "finding_id": "authority.article_date:32f2b35e137acd1d",
+    "message": "Not applicable: authority.article_date",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "not_applicable",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "expected": "machine-readable publication date",
+        "source": "page.published_at"
+      }
+    ],
+    "finding_id": "authority.article_date:27c2db90d16699f5",
+    "message": "The article publication date is not identifiable",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Freshness and temporal relevance are harder to assess.",
+    "category": "authority",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "2026-01-01",
+        "expected": "machine-readable publication date",
+        "source": "page.published_at"
+      }
+    ],
+    "finding_id": "authority.article_date:928dc459c472d227",
+    "message": "Passed: authority.article_date",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Expose an accurate publication date in visible and structured content."
+    },
+    "rule_id": "authority.article_date",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The article does not expose a machine-readable publication date.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/"
+          ],
+          "value": "f111112cce5becd2815c96fa607f817cac6f11c65324b69ef1cd03a78d8589c6"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:c4bbc9abcfc42c39",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-one"
+          ],
+          "value": "d2d4b40a574aa39820d3480383ebdad25c9231d91dae70f358afeb164f43e73e"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:ce91186e2919416e",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-two"
+          ],
+          "value": "a8dde9d638d56dbd9ec7aea550be3c267f78a8e46f35c7450022c8827784417c"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.normalized content hash"
+      }
+    ],
+    "finding_id": "consistency.duplicate_content:52b87d3258d4c8bf",
+    "message": "The page has a unique normalized content hash",
+    "rule_id": "consistency.duplicate_content",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/"
+          ],
+          "value": "合成ニュース一覧の目的、内容、利用条件を説明します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:b2b6197c783d5b9b",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-one"
+          ],
+          "value": "運用改善の記事の目的、内容、利用条件を説明します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:feb9bf25bc99a2b3",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-two"
+          ],
+          "value": "更新計画の記事の目的、内容、利用条件を説明します。"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.description"
+      }
+    ],
+    "finding_id": "consistency.duplicate_description:e9675cc03bc2c684",
+    "message": "The page has a unique description",
+    "rule_id": "consistency.duplicate_description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/"
+          ],
+          "value": "合成ニュース一覧"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:7a6d3c3e5c426d8a",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-one"
+          ],
+          "value": "運用改善の記事"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:701d47db94aaaa26",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended page.",
+    "category": "consistency",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": {
+          "urls": [
+            "https://news.example.invalid/article-two"
+          ],
+          "value": "更新計画の記事"
+        },
+        "expected": "unique value for pages with distinct intent",
+        "source": "site.title"
+      }
+    ],
+    "finding_id": "consistency.duplicate_title:9143bc13b2038bde",
+    "message": "The page has a unique title",
+    "rule_id": "consistency.duplicate_title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Duplicate signals make the representative URL ambiguous.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "0 or 1",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:20223aa501183a56",
+    "message": "Passed: http.redirect_chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "0 or 1",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:3d362355e750050f",
+    "message": "Passed: http.redirect_chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Discovery and referral traffic may be slower or less reliable.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "0 or 1",
+        "source": "http.redirect_history"
+      }
+    ],
+    "finding_id": "http.redirect_chain:efe391da96ded116",
+    "message": "Passed: http.redirect_chain",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Redirect directly to the final URL."
+    },
+    "rule_id": "http.redirect_chain",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple redirects add latency and can obscure the final canonical URL.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:7adddcff321a605a",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://news.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:ce5fc6e189946a50",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Unavailable pages cannot reliably participate in search or AI answers.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 200,
+        "expected": "200-299",
+        "source": "http"
+      }
+    ],
+    "finding_id": "http.status:c824c0c21b4d7d4b",
+    "message": "Passed: http.status",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Return a stable 2xx response for the canonical page."
+    },
+    "rule_id": "http.status",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Crawlers may be unable to retrieve the intended document.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "AI crawler availability remains unknown.",
+    "category": "crawlability",
+    "confidence": 0.0,
+    "evidence": [
+      {
+        "expected": "readable robots.txt",
+        "source": "robots.txt"
+      }
+    ],
+    "finding_id": "robots.available:19c9daeb87d80375",
+    "message": "robots.txt could not be evaluated",
+    "rule_id": "robots.available",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "unknown",
+    "technical_impact": "Crawler-specific access rules could not be confirmed.",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": true,
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:0466024b49db101a",
+    "message": "The page appears in a discovered sitemap",
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": true,
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:b8c01bebba38048f",
+    "message": "The page appears in a discovered sitemap",
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Unlisted pages may be discovered or refreshed less consistently.",
+    "category": "crawlability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": false,
+        "expected": true,
+        "source": "sitemap"
+      }
+    ],
+    "finding_id": "sitemap.membership:d292fffbb13d00aa",
+    "message": "The page was not found in a discovered sitemap",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Add the canonical URL to the appropriate XML sitemap."
+    },
+    "rule_id": "sitemap.membership",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "Sitemaps help crawlers discover canonical site URLs.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 43,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:aef01b4af61c7a8a",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://news.example.invalid/",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 40,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:e6df81237bad9268",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "Search and AI systems may have too little reusable textual content.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 43,
+        "expected": "more than 0 characters",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text:65ae75ce05a3d35e",
+    "message": "Passed: content.main_text",
+    "remediation": {
+      "effort": "medium",
+      "owner": "engineer",
+      "summary": "Expose the primary content as semantic HTML in the initial response."
+    },
+    "rule_id": "content.main_text",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The analyzer could not isolate meaningful primary text.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 4.0
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "actual": 43,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:540117f444a12de2",
+    "message": "The extracted main text is short",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://news.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "actual": 40,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:4abd79106fe83f5d",
+    "message": "The extracted main text is short",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page may not answer detailed questions without additional context.",
+    "category": "extractability",
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "actual": 43,
+        "expected": "at least 200 characters",
+        "note": "Heuristic only; short pages can still be appropriate.",
+        "source": "extracted.main_text"
+      }
+    ],
+    "finding_id": "content.main_text_depth:91df33f4a7850df2",
+    "message": "The extracted main text is short",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "content.main_text_depth",
+    "rule_version": "1.0",
+    "severity": "low",
+    "status": "warning",
+    "technical_impact": "The page contains little extractable primary text under the configured heuristic.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:410f57167462f054",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://news.example.invalid/",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:8b31fe75fc095d6e",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "Reported metrics for this page may have reduced confidence.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no extraction warnings",
+        "source": "extractor"
+      }
+    ],
+    "finding_id": "extractor.warnings:f2575eb90a31dabb",
+    "message": "Passed: extractor.warnings",
+    "rule_id": "extractor.warnings",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Part of the extraction pipeline produced an uncertain result.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 0.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=utf-8",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:b86af45354a9973b",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=utf-8",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:6df7766260f5e42d",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "AI and search systems may interpret or skip the resource incorrectly.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "text/html; charset=utf-8",
+        "expected": "text/html",
+        "source": "http.content-type"
+      }
+    ],
+    "finding_id": "http.content_type:00ec344f8dd0021f",
+    "message": "Passed: http.content_type",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "http.content_type",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "HTML extraction cannot be applied reliably to the response.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "合成ニュース一覧"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:71cf74c9194053d2",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "運用改善の記事"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:22b6d2eec7764730",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page topic may be harder to identify and summarize.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "更新計画の記事"
+        ],
+        "expected": "at least one H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_present:4bbd35ff49bbee9a",
+    "message": "Passed: structure.h1_present",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The primary visible topic is not marked with a top-level heading.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "合成ニュース一覧"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:7a462cb9cf29b09f",
+    "message": "Passed: structure.h1_single",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://news.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "運用改善の記事"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:96b95cc0ba98b7c3",
+    "message": "Passed: structure.h1_single",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated summaries may identify the page topic less consistently.",
+    "category": "extractability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "更新計画の記事"
+        ],
+        "expected": "one primary H1",
+        "source": "html.h1"
+      }
+    ],
+    "finding_id": "structure.h1_single:015383910955b379",
+    "message": "Passed: structure.h1_single",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "structure.h1_single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Multiple primary headings can make the page hierarchy ambiguous.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:4474534b75158279",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-one"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:249f14f90f5efeb2",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Signals may be split across duplicate or parameterized URLs.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-two"
+        ],
+        "expected": "one canonical URL",
+        "selector": "link[rel=canonical]",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.present:5fdebaf6d4c35c09",
+    "message": "Passed: canonical.present",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The preferred URL is not explicitly declared.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/"
+        ],
+        "expected": "same host as news.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:668bf19ed3a7f2e2",
+    "message": "Passed: canonical.same_host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-one"
+        ],
+        "expected": "same host as news.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:4f336231490c4ed5",
+    "message": "Passed: canonical.same_host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The audited domain may not receive visibility credit for this content.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-two"
+        ],
+        "expected": "same host as news.example.invalid",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.same_host:4342c981fc3b85d4",
+    "message": "Passed: canonical.same_host",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.same_host",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Authority is being assigned to a URL on another host.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:b801837a6de4b799",
+    "message": "Passed: canonical.single",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-one"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:5a2de90b1ee474c8",
+    "message": "Passed: canonical.single",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search and AI systems may select an unintended version of the page.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "https://news.example.invalid/article-two"
+        ],
+        "expected": "exactly one canonical URL",
+        "source": "html.link[rel=canonical]"
+      }
+    ],
+    "finding_id": "canonical.single:d53690928f93d806",
+    "message": "Passed: canonical.single",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Update the affected page template or response metadata."
+    },
+    "rule_id": "canonical.single",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Conflicting canonical declarations make the preferred URL ambiguous.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:a0a72a0bae9a9873",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://news.example.invalid/",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:1524ade662865c1a",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "The page is unlikely to appear as a searchable or cited result.",
+    "category": "indexability",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no noindex or none directive",
+        "source": "robots_directives"
+      }
+    ],
+    "finding_id": "index.noindex:93bce8bcd8a72dd5",
+    "message": "Passed: index.noindex",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Remove noindex only if the page is intended to be public."
+    },
+    "rule_id": "index.noindex",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page explicitly requests exclusion from search indexing.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 5.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:2335f7f671ba1720",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://news.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:a2e1470a17802fa1",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and crawlers cannot follow the intended content path.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "no internal target with status 400 or higher",
+        "source": "site.internal_link"
+      }
+    ],
+    "finding_id": "links.broken_internal:fbefbc9776479b80",
+    "message": "No known broken internal links were found",
+    "rule_id": "links.broken_internal",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "An internal link resolves to an error response.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:62d3c1fa6f278826",
+    "message": "Not applicable: links.incoming",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Link to the page from a relevant index or topic page."
+    },
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "not_applicable",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://news.example.invalid/",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 1,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:5777d937dd3d47d1",
+    "message": "The page has incoming internal links",
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Orphan pages may be discovered and cited less consistently.",
+    "category": "links",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 0,
+        "expected": "at least one incoming internal link",
+        "source": "site.internal_link_graph"
+      }
+    ],
+    "finding_id": "links.incoming:e3d80926c4be5be2",
+    "message": "The page appears to be orphaned",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Link to the page from a relevant index or topic page."
+    },
+    "rule_id": "links.incoming",
+    "rule_version": "1.0",
+    "severity": "medium",
+    "status": "warning",
+    "technical_impact": "Incoming internal links support discovery and site hierarchy.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 2.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "合成ニュース一覧の目的、内容、利用条件を説明します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:1d30952ea2ca3128",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "運用改善の記事の目的、内容、利用条件を説明します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:07eafaacc531aa5f",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Search snippets and automated summaries have less explicit context.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "更新計画の記事の目的、内容、利用条件を説明します。",
+        "expected": "non-empty description",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description:c75b176ef276fc9d",
+    "message": "Passed: metadata.description",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "No concise page summary is provided in metadata.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 26,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:392167b07a18d7d8",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://news.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 25,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:714129956994d921",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "The page summary may be presented inconsistently.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 25,
+        "expected": "at most 180 characters",
+        "source": "html.meta[name=description]"
+      }
+    ],
+    "finding_id": "metadata.description_length:7660b48859da4ab5",
+    "message": "Passed: metadata.description_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.description_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The description may be truncated or difficult to reuse.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:0ce56ba114706d0e",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:43daac7bd59470f6",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Language and regional targeting may be less precise.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "ja",
+        "source": "html.lang"
+      }
+    ],
+    "finding_id": "metadata.language:1c0d0c03781ea745",
+    "message": "Passed: metadata.language",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Set a valid lang attribute on the html element."
+    },
+    "rule_id": "metadata.language",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "Automated systems must infer the language from content.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "合成ニュース一覧",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:a9cf7e7613b756be",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://news.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "運用改善の記事",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:d5e98f12410f95c9",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "The page may be difficult to identify and cite clearly.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": "更新計画の記事",
+        "expected": "non-empty title",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title:ee6faf07262f8bc4",
+    "message": "Passed: metadata.title",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The document has no concise machine-readable title.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 8,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:2bf713e061ae4644",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://news.example.invalid/",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 7,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:b41d10eeaa14bf3b",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Users and automated systems may receive a less clear page label.",
+    "category": "metadata",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": 7,
+        "expected": "5-70 characters",
+        "source": "html.title"
+      }
+    ],
+    "finding_id": "metadata.title_length:b3e1e9e0d291977e",
+    "message": "Passed: metadata.title_length",
+    "remediation": {
+      "effort": "low",
+      "owner": "content",
+      "summary": "Add or revise the affected page content."
+    },
+    "rule_id": "metadata.title_length",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The title may be too short to disambiguate or too long to present cleanly.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 0.5
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:b6895e8ae5ae4ba5",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://news.example.invalid/",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:b25a90c18cf0a737",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems may ignore or misread the structured information.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [],
+        "expected": "parseable structured data",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.parseable:727d3bbc5fe8cdfb",
+    "message": "Passed: structured_data.parseable",
+    "remediation": {
+      "effort": "low",
+      "owner": "engineer",
+      "summary": "Correct the malformed structured-data block."
+    },
+    "rule_id": "structured_data.parseable",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "At least one machine-readable metadata block is malformed.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 3.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "json-ld"
+        ],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:77bf6c6fb726ddc6",
+    "message": "Passed: structured_data.present",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://news.example.invalid/",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "json-ld"
+        ],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:c1e81e1001b878eb",
+    "message": "Passed: structured_data.present",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://news.example.invalid/article-one",
+    "weight": 1.0
+  },
+  {
+    "business_impact": "Automated systems must derive all facts from unstructured text.",
+    "category": "structured_data",
+    "confidence": 1.0,
+    "evidence": [
+      {
+        "actual": [
+          "json-ld"
+        ],
+        "expected": "at least one structured metadata block",
+        "source": "embedded_structured_data"
+      }
+    ],
+    "finding_id": "structured_data.present:cded65301b405fb2",
+    "message": "Passed: structured_data.present",
+    "remediation": {
+      "effort": "medium",
+      "owner": "mixed",
+      "summary": "Add structured data only where it accurately represents visible content."
+    },
+    "rule_id": "structured_data.present",
+    "rule_version": "1.0",
+    "severity": "info",
+    "status": "pass",
+    "technical_impact": "The page provides no JSON-LD, Microdata, RDFa, or Open Graph block.",
+    "url": "https://news.example.invalid/article-two",
+    "weight": 1.0
+  }
+]

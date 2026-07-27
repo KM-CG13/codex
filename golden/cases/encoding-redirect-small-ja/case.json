@@ -1,0 +1,49 @@
+{
+  "approved_engine_version": "0.4.0",
+  "approved_ruleset_version": "2026.07",
+  "captured_at": "2026-07-26T00:00:00Z",
+  "case_id": "encoding-redirect-small-ja",
+  "coverage": {
+    "capture_size": "small_2_20",
+    "languages": [
+      "ja"
+    ],
+    "regression_targets": [
+      "encoding",
+      "redirects",
+      "robots",
+      "structured_data"
+    ],
+    "rendering_mode": "hybrid",
+    "site_type": "corporate",
+    "structured_data_state": "json_ld"
+  },
+  "expected_findings_sha256": "7a204f336d877d9d3b71eabbe826922ce7c2f18af6899b224bdc7129070d2515",
+  "expected_summary_sha256": "b8aac8cf5aa405c72d537aecada2dc369602f5734f8d26b51a238ccb4976c6a7",
+  "intake_report_sha256": "c4b9b75e49d440d4f39973aeaceabee024a19baeb33a71de7a71c7308ae2b29e",
+  "notes": "Shift_JIS本文、複数redirect、robots、JSON-LD抽出を保護する。",
+  "schema_version": "1.1",
+  "settings": {
+    "crawl_delay_seconds": 0.25,
+    "description_max_characters": 180,
+    "include_subdomains": false,
+    "max_concurrency": 1,
+    "max_pages": 1000,
+    "max_redirects": 10,
+    "max_requests_per_host": 400,
+    "max_response_bytes": 5000000,
+    "min_main_text_characters": 200,
+    "obey_robots": true,
+    "report_locale": "ja",
+    "request_timeout_seconds": 20.0,
+    "retry_attempts": 2,
+    "retry_backoff_seconds": 0.5,
+    "strip_tracking_parameters": true,
+    "title_max_characters": 70,
+    "title_min_characters": 5,
+    "user_agent": "LLMOAuditBot/0.4 (+https://example.invalid/llmo-audit)"
+  },
+  "source_kind": "synthetic",
+  "source_url": "https://legacy.example.invalid/",
+  "title": "Shift_JISとredirect chain"
+}

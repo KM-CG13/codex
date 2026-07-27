@@ -1,0 +1,153 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "サイト診断ホームサイト診断ホーム保存済みサイトの主要ページ、既知のエラー、案内経路を一覧します。最終ページ壊れたリンク",
+      "canonical_urls": [
+        "https://signals.example.invalid/"
+      ],
+      "description": "サイト診断ホームの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "サイト診断ホーム"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "壊れたリンク",
+          "url": "https://signals.example.invalid/broken"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "最終ページ",
+          "url": "https://signals.example.invalid/final"
+        }
+      ],
+      "main_text": "サイト診断ホーム 保存済みサイトの主要ページ、既知のエラー、案内経路を一覧します。 最終ページ 壊れたリンク",
+      "normalized_content_sha256": "5387e01396a5c9a83fedace67a81fa7a46b216828446d3cecd8d4c36a0271fa8",
+      "redirect_history": [],
+      "requested_url": "https://signals.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "c9e3f5a842c0edb6455adf4bb37c63c37008cfbb79c67981ba8ebfe7b1aba942",
+      "status_code": 200,
+      "structured_data": [],
+      "title": "サイト診断ホーム",
+      "url": "https://signals.example.invalid/"
+    },
+    {
+      "body_text": "利用できないページ利用できないページこのURLはエラーステータスを返す想定の合成ページです。",
+      "canonical_urls": [
+        "https://signals.example.invalid/broken"
+      ],
+      "description": "利用できないページの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "利用できないページ"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "利用できないページ このURLはエラーステータスを返す想定の合成ページです。",
+      "normalized_content_sha256": "8bcc870191c5cb535d356c8d8061072940301cd3338979a130192b60d4bf0c6f",
+      "redirect_history": [],
+      "requested_url": "https://signals.example.invalid/broken",
+      "robots_directives": [],
+      "source_sha256": "910d12717609ea2649a5f9ace39a1e9c6d7f69e53462222f500ec282ebe4fbb4",
+      "status_code": 404,
+      "structured_data": [],
+      "title": "利用できないページ",
+      "url": "https://signals.example.invalid/broken"
+    },
+    {
+      "body_text": "重複する案内ページ重複する案内ページこの本文は意図的に二つのURLへ配置し、重複本文のサイト横断診断を確認します。代表URLを判断できるよう、統合または差別化が必要な状態です。",
+      "canonical_urls": [
+        "https://signals.example.invalid/final"
+      ],
+      "description": "重複する案内ページの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "重複する案内ページ"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "重複する案内ページ この本文は意図的に二つのURLへ配置し、重複本文のサイト横断診断を確認します。代表URLを判断できるよう、統合または差別化が必要な状態です。",
+      "normalized_content_sha256": "32fc4dd466081aad9fe52eda111475b64106800d5e25726da0083a2e217bec66",
+      "redirect_history": [
+        {
+          "location": "https://signals.example.invalid/middle",
+          "status_code": 301,
+          "url": "https://signals.example.invalid/old"
+        },
+        {
+          "location": "https://signals.example.invalid/final",
+          "status_code": 302,
+          "url": "https://signals.example.invalid/middle"
+        }
+      ],
+      "requested_url": "https://signals.example.invalid/old",
+      "robots_directives": [],
+      "source_sha256": "a2c7db5346a22742761a19637c4b7149e0d08f1c6a706e6423bc0d3a1fa4b183",
+      "status_code": 200,
+      "structured_data": [],
+      "title": "重複する案内ページ",
+      "url": "https://signals.example.invalid/final"
+    },
+    {
+      "body_text": "重複する案内ページ重複する案内ページこの本文は意図的に二つのURLへ配置し、重複本文のサイト横断診断を確認します。代表URLを判断できるよう、統合または差別化が必要な状態です。",
+      "canonical_urls": [
+        "https://signals.example.invalid/orphan"
+      ],
+      "description": "重複する案内ページの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "重複する案内ページ"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "重複する案内ページ この本文は意図的に二つのURLへ配置し、重複本文のサイト横断診断を確認します。代表URLを判断できるよう、統合または差別化が必要な状態です。",
+      "normalized_content_sha256": "32fc4dd466081aad9fe52eda111475b64106800d5e25726da0083a2e217bec66",
+      "redirect_history": [],
+      "requested_url": "https://signals.example.invalid/orphan",
+      "robots_directives": [],
+      "source_sha256": "94b28d96bd14ccf683229fef946305d9478ccaa1e2d94813e10fc7f036edf53d",
+      "status_code": 200,
+      "structured_data": [],
+      "title": "重複する案内ページ",
+      "url": "https://signals.example.invalid/orphan"
+    }
+  ],
+  "robots_text": "User-agent: OAI-SearchBot\nDisallow: /orphan\nUser-agent: *\nAllow: /\n",
+  "robots_url": "https://signals.example.invalid/robots.txt",
+  "sitemap_urls": [
+    "https://signals.example.invalid/",
+    "https://signals.example.invalid/broken",
+    "https://signals.example.invalid/final"
+  ],
+  "start_url": "https://signals.example.invalid/"
+}

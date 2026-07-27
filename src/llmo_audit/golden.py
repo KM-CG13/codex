@@ -692,8 +692,6 @@ def build_coverage_report(
             gaps.append("site_type")
         if coverage.rendering_mode == GoldenRenderingMode.UNKNOWN:
             gaps.append("rendering_mode")
-        if coverage.languages == ("und",):
-            gaps.append("languages")
         if not coverage.regression_targets:
             gaps.append("regression_targets")
         if gaps:

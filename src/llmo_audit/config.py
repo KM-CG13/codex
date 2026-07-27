@@ -22,7 +22,7 @@ class AuditConfig(BaseModel):
     retry_attempts: int = Field(default=2, ge=0, le=5)
     retry_backoff_seconds: float = Field(default=0.5, ge=0, le=30)
     max_requests_per_host: int = Field(default=400, ge=1, le=100_000)
-    user_agent: str = "LLMOAuditBot/0.2 (+https://example.invalid/llmo-audit)"
+    user_agent: str = "LLMOAuditBot/0.4 (+https://example.invalid/llmo-audit)"
     obey_robots: bool = True
     include_subdomains: bool = False
     strip_tracking_parameters: bool = True

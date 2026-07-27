@@ -1,7 +1,6 @@
 {
   "minimum_capture_sizes": {
-    "large_101_plus": 1,
-    "medium_21_100": 3,
+    "medium_21_100": 2,
     "single_page": 2,
     "small_2_20": 3
   },

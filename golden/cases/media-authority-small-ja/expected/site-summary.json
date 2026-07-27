@@ -1,0 +1,138 @@
+{
+  "analyzed_page_count": 3,
+  "category_scores": [
+    {
+      "applicable_weight": 15.0,
+      "category": "crawlability",
+      "fail_count": 0,
+      "pass_count": 8,
+      "score": 96.7,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 27.0,
+      "category": "indexability",
+      "fail_count": 0,
+      "pass_count": 12,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 18.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 15,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 24.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 12,
+      "score": 96.9,
+      "unknown_count": 0,
+      "warning_count": 3
+    },
+    {
+      "applicable_weight": 12.0,
+      "category": "structured_data",
+      "fail_count": 0,
+      "pass_count": 6,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 8.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 2,
+      "score": 75.0,
+      "unknown_count": 0,
+      "warning_count": 2
+    },
+    {
+      "applicable_weight": 13.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 4,
+      "score": 92.3,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 18.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 9,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    }
+  ],
+  "critical_blocker_ids": [],
+  "issue_groups": [
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://news.example.invalid/article-one"
+      ],
+      "message": "The article author is not identifiable",
+      "rule_id": "authority.article_author",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://news.example.invalid/article-one"
+      ],
+      "message": "The article publication date is not identifiable",
+      "rule_id": "authority.article_date",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://news.example.invalid/article-two"
+      ],
+      "message": "The page appears to be orphaned",
+      "rule_id": "links.incoming",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://news.example.invalid/article-two"
+      ],
+      "message": "The page was not found in a discovered sitemap",
+      "rule_id": "sitemap.membership",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 3,
+      "affected_urls": [
+        "https://news.example.invalid/",
+        "https://news.example.invalid/article-one",
+        "https://news.example.invalid/article-two"
+      ],
+      "message": "The extracted main text is short",
+      "rule_id": "content.main_text_depth",
+      "severity": "low"
+    }
+  ],
+  "page_count": 3,
+  "radar": {
+    "authority": 75.0,
+    "consistency": 100.0,
+    "crawlability": 96.7,
+    "extractability": 96.9,
+    "indexability": 100.0,
+    "links": 92.3,
+    "metadata": 100.0,
+    "structured_data": 100.0
+  }
+}

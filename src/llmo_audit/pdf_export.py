@@ -63,13 +63,29 @@ def export_report_pdfs(
     browser: Path | None = None,
 ) -> tuple[Path, ...]:
     analysis_directory = analysis_directory.resolve()
-    report_paths = (
+    report_paths: tuple[Path, ...] = (
         analysis_directory / "report-engineer.html",
         analysis_directory / "report-sales.html",
     )
     missing = [path.name for path in report_paths if not path.is_file()]
     if missing:
         raise PdfExportError(f"Missing HTML report files: {', '.join(missing)}")
+    rendered_report_paths = (
+        analysis_directory / "report-render-engineer.html",
+        analysis_directory / "report-render-sales.html",
+    )
+    rendered_present = tuple(path.is_file() for path in rendered_report_paths)
+    if any(rendered_present) and not all(rendered_present):
+        missing_rendered = [
+            path.name
+            for path, present in zip(rendered_report_paths, rendered_present, strict=True)
+            if not present
+        ]
+        raise PdfExportError(
+            f"Incomplete rendered-DOM report pair; missing: {', '.join(missing_rendered)}"
+        )
+    if all(rendered_present):
+        report_paths += rendered_report_paths
 
     browser_executable = find_browser(browser)
     output_directory = output.resolve() if output is not None else analysis_directory / "pdf"

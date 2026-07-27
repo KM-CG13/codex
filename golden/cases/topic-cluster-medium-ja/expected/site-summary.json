@@ -1,0 +1,167 @@
+{
+  "analyzed_page_count": 21,
+  "category_scores": [
+    {
+      "applicable_weight": 105.0,
+      "category": "crawlability",
+      "fail_count": 0,
+      "pass_count": 62,
+      "score": 99.5,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 189.0,
+      "category": "indexability",
+      "fail_count": 0,
+      "pass_count": 84,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 126.0,
+      "category": "metadata",
+      "fail_count": 0,
+      "pass_count": 105,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 168.0,
+      "category": "extractability",
+      "fail_count": 0,
+      "pass_count": 84,
+      "score": 96.9,
+      "unknown_count": 0,
+      "warning_count": 21
+    },
+    {
+      "applicable_weight": 84.0,
+      "category": "structured_data",
+      "fail_count": 0,
+      "pass_count": 42,
+      "score": 100.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 0.0,
+      "category": "authority",
+      "fail_count": 0,
+      "pass_count": 0,
+      "score": 0.0,
+      "unknown_count": 0,
+      "warning_count": 0
+    },
+    {
+      "applicable_weight": 103.0,
+      "category": "links",
+      "fail_count": 0,
+      "pass_count": 40,
+      "score": 99.0,
+      "unknown_count": 0,
+      "warning_count": 1
+    },
+    {
+      "applicable_weight": 126.0,
+      "category": "consistency",
+      "fail_count": 0,
+      "pass_count": 57,
+      "score": 95.2,
+      "unknown_count": 0,
+      "warning_count": 6
+    }
+  ],
+  "critical_blocker_ids": [],
+  "issue_groups": [
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://cluster.example.invalid/topic-19",
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "Multiple URLs contain the same extracted main content",
+      "rule_id": "consistency.duplicate_content",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://cluster.example.invalid/topic-19",
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "Multiple pages use the same meta description",
+      "rule_id": "consistency.duplicate_description",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 2,
+      "affected_urls": [
+        "https://cluster.example.invalid/topic-19",
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "Multiple pages use the same title",
+      "rule_id": "consistency.duplicate_title",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "The page appears to be orphaned",
+      "rule_id": "links.incoming",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 1,
+      "affected_urls": [
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "The page was not found in a discovered sitemap",
+      "rule_id": "sitemap.membership",
+      "severity": "medium"
+    },
+    {
+      "affected_count": 21,
+      "affected_urls": [
+        "https://cluster.example.invalid/",
+        "https://cluster.example.invalid/topic-01",
+        "https://cluster.example.invalid/topic-02",
+        "https://cluster.example.invalid/topic-03",
+        "https://cluster.example.invalid/topic-04",
+        "https://cluster.example.invalid/topic-05",
+        "https://cluster.example.invalid/topic-06",
+        "https://cluster.example.invalid/topic-07",
+        "https://cluster.example.invalid/topic-08",
+        "https://cluster.example.invalid/topic-09",
+        "https://cluster.example.invalid/topic-10",
+        "https://cluster.example.invalid/topic-11",
+        "https://cluster.example.invalid/topic-12",
+        "https://cluster.example.invalid/topic-13",
+        "https://cluster.example.invalid/topic-14",
+        "https://cluster.example.invalid/topic-15",
+        "https://cluster.example.invalid/topic-16",
+        "https://cluster.example.invalid/topic-17",
+        "https://cluster.example.invalid/topic-18",
+        "https://cluster.example.invalid/topic-19",
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "message": "The extracted main text is short",
+      "rule_id": "content.main_text_depth",
+      "severity": "low"
+    }
+  ],
+  "page_count": 21,
+  "radar": {
+    "consistency": 95.2,
+    "crawlability": 99.5,
+    "extractability": 96.9,
+    "indexability": 100.0,
+    "links": 99.0,
+    "metadata": 100.0,
+    "structured_data": 100.0
+  }
+}

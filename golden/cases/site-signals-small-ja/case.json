@@ -1,0 +1,50 @@
+{
+  "approved_engine_version": "0.4.0",
+  "approved_ruleset_version": "2026.07",
+  "captured_at": "2026-07-26T00:00:00Z",
+  "case_id": "site-signals-small-ja",
+  "coverage": {
+    "capture_size": "small_2_20",
+    "languages": [
+      "ja"
+    ],
+    "regression_targets": [
+      "duplicates",
+      "links",
+      "redirects",
+      "robots",
+      "sitemap"
+    ],
+    "rendering_mode": "static",
+    "site_type": "corporate",
+    "structured_data_state": "none"
+  },
+  "expected_findings_sha256": "b864de07032c75b5437afe26f0d2fc4242dd13e6e53b972672b1440de59eaa78",
+  "expected_summary_sha256": "8a71f3745eded033fa79b1e26e3f9ab6186522c3c41c8bb47799dc5bcabe9b9f",
+  "intake_report_sha256": "d78a639850f1ea6a8fa29a822d995ed4419bfa965dfde269531cbc24faeea464",
+  "notes": "重複、broken link、孤立、redirect、robots、sitemap診断を保護する。",
+  "schema_version": "1.1",
+  "settings": {
+    "crawl_delay_seconds": 0.25,
+    "description_max_characters": 180,
+    "include_subdomains": false,
+    "max_concurrency": 1,
+    "max_pages": 1000,
+    "max_redirects": 10,
+    "max_requests_per_host": 400,
+    "max_response_bytes": 5000000,
+    "min_main_text_characters": 200,
+    "obey_robots": true,
+    "report_locale": "ja",
+    "request_timeout_seconds": 20.0,
+    "retry_attempts": 2,
+    "retry_backoff_seconds": 0.5,
+    "strip_tracking_parameters": true,
+    "title_max_characters": 70,
+    "title_min_characters": 5,
+    "user_agent": "LLMOAuditBot/0.4 (+https://example.invalid/llmo-audit)"
+  },
+  "source_kind": "synthetic",
+  "source_url": "https://signals.example.invalid/",
+  "title": "小規模サイト横断診断"
+}

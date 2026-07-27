@@ -7,6 +7,12 @@ from typing import Annotated
 
 import typer
 
+from .benchmarking import (
+    BenchmarkPolicy,
+    benchmark_report_json,
+    load_benchmark_policy,
+    run_local_benchmark,
+)
 from .config import AuditConfig, ReportLocale
 from .crawler import SiteCrawler, load_local_html, load_previous_analysis
 from .golden import (
@@ -33,9 +39,16 @@ from .intake import (
     render_intake_markdown,
     scan_intake_directory,
 )
+from .local_bundle import load_local_bundle, load_local_directory
 from .models import AnalysisManifest, PageSnapshot, SiteContext
 from .pdf_export import PdfExportError, export_report_pdfs
+from .rendering import RenderingUnavailableError, render_analysis
 from .schemas import export_schemas
+from .semantic import (
+    SemanticSource,
+    apply_semantic_result,
+    export_semantic_request,
+)
 from .service import analyze_and_write
 from .storage import OutputStore
 from .urls import normalize_url
@@ -44,6 +57,287 @@ app = typer.Typer(
     no_args_is_help=True,
     help="Deterministic LLM-readiness website auditing.",
 )
+
+
+@app.command("semantic-export")
+def semantic_export(
+    analysis_directory: Annotated[
+        Path,
+        typer.Argument(
+            exists=True,
+            file_okay=False,
+            readable=True,
+            help="Existing static LLMO Audit output directory.",
+        ),
+    ],
+    output: Annotated[
+        Path | None,
+        typer.Option("--output", "-o", help="Semantic request JSON destination."),
+    ] = None,
+    max_pages: Annotated[
+        int,
+        typer.Option("--max-pages", min=1, max=10_000),
+    ] = 100,
+    max_text_characters: Annotated[
+        int,
+        typer.Option("--max-text-characters", min=200, max=100_000),
+    ] = 4_000,
+) -> None:
+    """Export a deterministic, provider-neutral semantic classification request."""
+    try:
+        request, destination = export_semantic_request(
+            analysis_directory,
+            output=output,
+            max_pages=max_pages,
+            max_text_characters=max_text_characters,
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    typer.echo(
+        f"セマンティック要求を{len(request.pages)}ページ分出力しました。"
+        f"request hash: {request.request_sha256}"
+    )
+    typer.echo(f"出力先: {destination}")
+
+
+@app.command("semantic-apply")
+def semantic_apply(
+    analysis_directory: Annotated[
+        Path,
+        typer.Argument(
+            exists=True,
+            file_okay=False,
+            readable=True,
+            help="Existing static LLMO Audit output directory.",
+        ),
+    ],
+    request: Annotated[
+        Path | None,
+        typer.Option(
+            "--request",
+            exists=True,
+            dir_okay=False,
+            readable=True,
+            help="Semantic request JSON. Defaults to the analysis directory.",
+        ),
+    ] = None,
+    response: Annotated[
+        Path | None,
+        typer.Option(
+            "--response",
+            exists=True,
+            dir_okay=False,
+            readable=True,
+            help="Optional provider response JSON.",
+        ),
+    ] = None,
+    overrides: Annotated[
+        Path | None,
+        typer.Option(
+            "--overrides",
+            exists=True,
+            dir_okay=False,
+            readable=True,
+            help="Optional reviewed manual override JSON.",
+        ),
+    ] = None,
+    output: Annotated[
+        Path | None,
+        typer.Option("--output", "-o", help="Merged semantic result JSON destination."),
+    ] = None,
+) -> None:
+    """Validate and merge AI suggestions with higher-priority manual values."""
+    try:
+        result, destination = apply_semantic_result(
+            analysis_directory,
+            request_path=request,
+            response_path=response,
+            overrides_path=overrides,
+            output=output,
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    ai_pages = sum(
+        page.source in {SemanticSource.AI, SemanticSource.AI_WITH_MANUAL} for page in result.pages
+    )
+    manual_pages = sum(
+        page.source in {SemanticSource.MANUAL, SemanticSource.AI_WITH_MANUAL}
+        for page in result.pages
+    )
+    fallback_pages = sum(page.source == SemanticSource.FALLBACK for page in result.pages)
+    typer.echo(
+        f"セマンティック結果: AI候補 {ai_pages}ページ、"
+        f"手動値 {manual_pages}ページ、fallback {fallback_pages}ページ"
+    )
+    typer.echo("静的Findingおよびスコアは変更していません。")
+    typer.echo(f"出力先: {destination}")
+
+
+@app.command("render-analysis")
+def render_analysis_command(
+    analysis_directory: Annotated[
+        Path,
+        typer.Argument(
+            exists=True,
+            file_okay=False,
+            readable=True,
+            help="Existing static LLMO Audit output directory.",
+        ),
+    ],
+    max_pages: Annotated[
+        int,
+        typer.Option(
+            "--max-pages",
+            min=1,
+            max=100,
+            help="Maximum pages rendered by the optional browser layer.",
+        ),
+    ] = 10,
+    timeout_seconds: Annotated[
+        float,
+        typer.Option("--timeout-seconds", min=1, max=120),
+    ] = 30.0,
+    settle_milliseconds: Annotated[
+        int,
+        typer.Option(
+            "--settle-milliseconds",
+            min=0,
+            max=10_000,
+            help="Fixed wait after DOMContentLoaded before DOM capture.",
+        ),
+    ] = 1_000,
+    max_requests: Annotated[
+        int,
+        typer.Option(
+            "--max-requests",
+            min=1,
+            max=100_000,
+            help="Total browser subrequest budget for this rendering run.",
+        ),
+    ] = 1_000,
+    max_dom_bytes: Annotated[
+        int,
+        typer.Option(
+            "--max-dom-bytes",
+            min=10_000,
+            max=50_000_000,
+        ),
+    ] = 5_000_000,
+    include_subdomains: Annotated[
+        bool,
+        typer.Option("--include-subdomains"),
+    ] = False,
+    locale: Annotated[
+        ReportLocale,
+        typer.Option("--locale", help="Rendered-DOM report language: ja or en."),
+    ] = ReportLocale.JA,
+) -> None:
+    """Capture JavaScript-rendered DOMs separately and compare them with raw HTML."""
+    try:
+        manifest, _differences = asyncio.run(
+            render_analysis(
+                analysis_directory,
+                max_pages=max_pages,
+                timeout_seconds=timeout_seconds,
+                settle_milliseconds=settle_milliseconds,
+                max_requests=max_requests,
+                max_dom_bytes=max_dom_bytes,
+                include_subdomains=include_subdomains,
+                locale=locale,
+            )
+        )
+    except (RenderingUnavailableError, ValueError) as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    if locale == ReportLocale.JA:
+        typer.echo(
+            f"レンダリング診断: 対象 {manifest.requested_page_count}ページ、"
+            f"確定 {manifest.captured_page_count}ページ、"
+            f"判定保留 {manifest.unknown_page_count}ページ、"
+            f"エラー {manifest.error_page_count}ページ"
+        )
+        typer.echo(f"出力先: {analysis_directory.resolve()}")
+    else:
+        typer.echo(
+            f"Rendered DOM diagnostic: {manifest.requested_page_count} selected, "
+            f"{manifest.captured_page_count} captured, "
+            f"{manifest.unknown_page_count} unknown, "
+            f"{manifest.error_page_count} errors"
+        )
+        typer.echo(f"Output: {analysis_directory.resolve()}")
+
+
+@app.command("benchmark-local")
+def benchmark_local(
+    policy_path: Annotated[
+        Path | None,
+        typer.Option(
+            "--policy",
+            exists=True,
+            dir_okay=False,
+            readable=True,
+            help="Benchmark policy JSON. Other threshold options are ignored.",
+        ),
+    ] = None,
+    pages: Annotated[
+        int,
+        typer.Option("--pages", min=2, max=10_000),
+    ] = 101,
+    repeats: Annotated[
+        int,
+        typer.Option("--repeats", min=2, max=10),
+    ] = 2,
+    max_median_seconds: Annotated[
+        float,
+        typer.Option("--max-median-seconds", min=0.001),
+    ] = 120.0,
+    max_peak_memory_mb: Annotated[
+        float,
+        typer.Option("--max-peak-memory-mb", min=1),
+    ] = 1_024.0,
+    max_artifact_mb: Annotated[
+        float,
+        typer.Option("--max-artifact-mb", min=1),
+    ] = 256.0,
+    output: Annotated[
+        Path,
+        typer.Option("--output", "-o", help="Benchmark JSON report destination."),
+    ] = Path("benchmark-report.json"),
+) -> None:
+    """Measure deterministic local-site analysis time, memory, and artifact size."""
+    try:
+        policy = (
+            load_benchmark_policy(policy_path)
+            if policy_path is not None
+            else BenchmarkPolicy(
+                page_count=pages,
+                repeats=repeats,
+                max_median_seconds=max_median_seconds,
+                max_peak_memory_mb=max_peak_memory_mb,
+                max_artifact_mb=max_artifact_mb,
+            )
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    report = run_local_benchmark(policy)
+    output = output.resolve()
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(
+        benchmark_report_json(report),
+        encoding="utf-8",
+        newline="\n",
+    )
+    status = "成功" if report.passed else "失敗"
+    typer.echo(
+        f"ローカルベンチマーク: {status}、{report.page_count}ページ x "
+        f"{report.repeats}回、中央値 {report.median_seconds:.3f}秒、"
+        f"peak memory中央値 {report.median_peak_memory_mb:.3f}MB、"
+        f"成果物中央値 {report.median_artifact_mb:.3f}MB"
+    )
+    typer.echo(f"出力先: {output}")
+    if report.violations:
+        for violation in report.violations:
+            typer.echo(f"- {violation}", err=True)
+        raise typer.Exit(code=1)
 
 
 @app.command("golden-create")
@@ -533,6 +827,114 @@ def analyze_html(
     config = AuditConfig(max_pages=1, report_locale=locale)
     store = OutputStore(output)
     site, snapshots = load_local_html(path, url=url, output=store)
+    analyze_and_write(
+        site=site,
+        snapshots=snapshots,
+        config=config,
+        output=store,
+        started_at=started_at,
+    )
+    typer.echo(cli_message("analyzed", locale, count=len(site.pages), output=store.root))
+
+
+@app.command("analyze-directory")
+def analyze_directory(
+    path: Annotated[
+        Path,
+        typer.Argument(
+            exists=True,
+            file_okay=False,
+            readable=True,
+            help="Directory containing index.html and other local HTML files.",
+        ),
+    ],
+    base_url: Annotated[
+        str,
+        typer.Option(
+            "--base-url",
+            help="Public root URL represented by the directory.",
+        ),
+    ],
+    output: Annotated[
+        Path,
+        typer.Option("--output", "-o", help="Output directory."),
+    ] = Path("output"),
+    max_pages: Annotated[
+        int,
+        typer.Option("--max-pages", min=1, max=10_000),
+    ] = 1_000,
+    locale: Annotated[
+        ReportLocale,
+        typer.Option("--locale", help="Report language: ja or en."),
+    ] = ReportLocale.JA,
+) -> None:
+    """Analyze a recursively discovered local HTML directory without network access."""
+    started_at = datetime.now(UTC)
+    config = AuditConfig(max_pages=max_pages, report_locale=locale)
+    store = OutputStore(output)
+    try:
+        site, snapshots = load_local_directory(
+            path,
+            base_url=base_url,
+            output=store,
+            config=config,
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
+    analyze_and_write(
+        site=site,
+        snapshots=snapshots,
+        config=config,
+        output=store,
+        started_at=started_at,
+    )
+    typer.echo(cli_message("analyzed", locale, count=len(site.pages), output=store.root))
+
+
+@app.command("analyze-bundle")
+def analyze_bundle(
+    manifest: Annotated[
+        Path,
+        typer.Argument(
+            exists=True,
+            dir_okay=False,
+            readable=True,
+            help="Local bundle JSON manifest.",
+        ),
+    ],
+    output: Annotated[
+        Path,
+        typer.Option("--output", "-o", help="Output directory."),
+    ] = Path("output"),
+    max_pages: Annotated[
+        int,
+        typer.Option("--max-pages", min=1, max=10_000),
+    ] = 1_000,
+    include_subdomains: Annotated[
+        bool,
+        typer.Option("--include-subdomains"),
+    ] = False,
+    locale: Annotated[
+        ReportLocale,
+        typer.Option("--locale", help="Report language: ja or en."),
+    ] = ReportLocale.JA,
+) -> None:
+    """Analyze a local multi-page scenario with statuses and crawler metadata."""
+    started_at = datetime.now(UTC)
+    config = AuditConfig(
+        max_pages=max_pages,
+        include_subdomains=include_subdomains,
+        report_locale=locale,
+    )
+    store = OutputStore(output)
+    try:
+        site, snapshots = load_local_bundle(
+            manifest,
+            output=store,
+            config=config,
+        )
+    except ValueError as exc:
+        raise typer.BadParameter(str(exc)) from exc
     analyze_and_write(
         site=site,
         snapshots=snapshots,

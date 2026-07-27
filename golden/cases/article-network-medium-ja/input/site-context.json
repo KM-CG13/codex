@@ -1,0 +1,1058 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "記事ネットワーク一覧{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"name\": \"記事ネットワーク一覧\"}記事ネットワーク一覧文字コードと記事メタデータを含む二十記事の合成ネットワークです。最初の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/"
+      ],
+      "description": "記事ネットワーク一覧の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "記事ネットワーク一覧"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "最初の記事",
+          "url": "https://articles.example.invalid/article-01"
+        }
+      ],
+      "main_text": "記事ネットワーク一覧 文字コードと記事メタデータを含む二十記事の合成ネットワークです。 最初の記事",
+      "normalized_content_sha256": "44a34155d6bbd2c55f2bf790adec44811cb2b6bd45694c1d4972db8c9a01777c",
+      "page_type": "CollectionPage",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "e9a0ceed082f77c82c6e85212c4ed1dce511f12bba3e9b439d45f54cf99a4ab3",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "記事ネットワーク一覧"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "記事ネットワーク一覧",
+      "url": "https://articles.example.invalid/"
+    },
+    {
+      "body_text": "検証記事01{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事01\"}検証記事01記事1の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-01"
+      ],
+      "description": "検証記事01の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事01"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-02"
+        }
+      ],
+      "main_text": "検証記事01 記事1の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "abdbc30aa482656f4639126c46a1e1d6a96c07f178339b97e2bbff7631569bcf",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-01",
+      "robots_directives": [],
+      "source_sha256": "b5b675c9bf3033d81f086730863781e2cdb05fd112ff25808ea34c33af730de9",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事01"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事01",
+      "url": "https://articles.example.invalid/article-01"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事02{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事02\"}検証記事02記事2の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-02"
+      ],
+      "description": "検証記事02の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事02"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-03"
+        }
+      ],
+      "main_text": "検証記事02 記事2の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "7ce8093374d78663f8ab13a83d0f7af114332b2d5a48c2859502bcea87bda499",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-02",
+      "robots_directives": [],
+      "source_sha256": "601a082c97b3dcc21e0bd6fb374f259960cd7adf1a0e729edc744943e5c5e318",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事02"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事02",
+      "url": "https://articles.example.invalid/article-02"
+    },
+    {
+      "body_text": "検証記事03{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事03\"}検証記事03記事3の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-03"
+      ],
+      "description": "検証記事03の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事03"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-04"
+        }
+      ],
+      "main_text": "検証記事03 記事3の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "b0f995a5218f353373bdde24e8f59796024cfaf9cfc384539ef1f23b8a9a8c65",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-03",
+      "robots_directives": [],
+      "source_sha256": "43a37e4ff021ae41f15529b330c082c15d9f2b83d82f3d64b90b1bd20373cb10",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事03"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事03",
+      "url": "https://articles.example.invalid/article-03"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事04{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事04\"}検証記事04記事4の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-04"
+      ],
+      "description": "検証記事04の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事04"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-05"
+        }
+      ],
+      "main_text": "検証記事04 記事4の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "4ca3860f92e1209b3f12869b9b913035923391263fcaadc7ff0ecbb3f079e97e",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-04",
+      "robots_directives": [],
+      "source_sha256": "f391c054c5340d9536003d9104072d6b4c8048729add3bb1adcbb928d1934d58",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事04"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事04",
+      "url": "https://articles.example.invalid/article-04"
+    },
+    {
+      "body_text": "検証記事05{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事05\"}検証記事05記事5の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-05"
+      ],
+      "description": "検証記事05の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=Shift_JIS"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事05"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-06"
+        }
+      ],
+      "main_text": "検証記事05 記事5の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "08da6b583000fbf1c37edaea3d76b19070c07c92c53ef9d3e03673bf4428d228",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-05",
+      "robots_directives": [],
+      "source_sha256": "ce3ba61c5d8f5c04cffe7fc62940ac334697d152a41951bbb9e4a1236b0800e8",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事05"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事05",
+      "url": "https://articles.example.invalid/article-05"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事06{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事06\"}検証記事06記事6の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-06"
+      ],
+      "description": "検証記事06の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事06"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-07"
+        }
+      ],
+      "main_text": "検証記事06 記事6の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "88dd996f9a25c02c51213a5623fe21b8289a5ee98fead6ca5afc408223488918",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-06",
+      "robots_directives": [],
+      "source_sha256": "96b506483372f871659045363a71f36f4142388568b94ae027b3c4f241968e42",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事06"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事06",
+      "url": "https://articles.example.invalid/article-06"
+    },
+    {
+      "body_text": "検証記事07{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事07\"}検証記事07記事7の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-07"
+      ],
+      "description": "検証記事07の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事07"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-08"
+        }
+      ],
+      "main_text": "検証記事07 記事7の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "29c8fbf1f55dd135cc33117a49d95ad03a935b4f37311c925550ffb28ac528d5",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-07",
+      "robots_directives": [],
+      "source_sha256": "72b407908184ef899195803f2d54a3b653d641a2ea95b0a15d89d0c41242b7fd",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事07"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事07",
+      "url": "https://articles.example.invalid/article-07"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事08{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事08\"}検証記事08記事8の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-08"
+      ],
+      "description": "検証記事08の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事08"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-09"
+        }
+      ],
+      "main_text": "検証記事08 記事8の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "2b0a47a8e6e5f1bd630f054a53ca332a32b172f7380d8951de4eaf64ebe907fd",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-08",
+      "robots_directives": [],
+      "source_sha256": "6ff0bff62bbc1575be5be10d8cc8419014d1472cd2768ae77f1813734274afa3",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事08"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事08",
+      "url": "https://articles.example.invalid/article-08"
+    },
+    {
+      "body_text": "検証記事09{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事09\"}検証記事09記事9の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-09"
+      ],
+      "description": "検証記事09の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事09"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-10"
+        }
+      ],
+      "main_text": "検証記事09 記事9の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "529c39c42aaad5ed94169c5309cc8f1634f2b2b88ee52038329282507d30b09b",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-09",
+      "robots_directives": [],
+      "source_sha256": "73eb2f04762f31448bc3e198b2e795158a139eaac7051b110c8e459082552c30",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事09"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事09",
+      "url": "https://articles.example.invalid/article-09"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事10{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事10\"}検証記事10記事10の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-10"
+      ],
+      "description": "検証記事10の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事10"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-11"
+        }
+      ],
+      "main_text": "検証記事10 記事10の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "938824c9b62cf7aa459fc76beb9e90948358b21016b3481014afe29360a77e55",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [
+        {
+          "location": "https://articles.example.invalid/middle-article-10",
+          "status_code": 301,
+          "url": "https://articles.example.invalid/old-article-10"
+        },
+        {
+          "location": "https://articles.example.invalid/article-10",
+          "status_code": 302,
+          "url": "https://articles.example.invalid/middle-article-10"
+        }
+      ],
+      "requested_url": "https://articles.example.invalid/old-article-10",
+      "robots_directives": [],
+      "source_sha256": "ced75eddb528af69fcf1c873ea0976792519296e427b97328391f832ed3bcc39",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事10"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事10",
+      "url": "https://articles.example.invalid/article-10"
+    },
+    {
+      "body_text": "検証記事11{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事11\"}検証記事11記事11の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-11"
+      ],
+      "description": "検証記事11の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事11"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-12"
+        }
+      ],
+      "main_text": "検証記事11 記事11の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "e259a77424fbf74627d2066f03fcfb38da85a8b3a76734e9388446712dd735e2",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-11",
+      "robots_directives": [],
+      "source_sha256": "896d2e7d0364c899a7afb82b7047b37b8b478e4385c3c05f140d3ec6be5b2481",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事11"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事11",
+      "url": "https://articles.example.invalid/article-11"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事12{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事12\"}検証記事12記事12の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-12"
+      ],
+      "description": "検証記事12の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事12"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-13"
+        }
+      ],
+      "main_text": "検証記事12 記事12の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "272cbee489003f09f4dae17386888c3a8eb7ac0650d153a3c35cf9faf5df52e7",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-12",
+      "robots_directives": [],
+      "source_sha256": "4cf2e838cfc000853d11c62c5102bd33d9614b275d03e21dab9aab1a563d7103",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事12"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事12",
+      "url": "https://articles.example.invalid/article-12"
+    },
+    {
+      "body_text": "検証記事13{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事13\"}検証記事13記事13の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-13"
+      ],
+      "description": "検証記事13の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事13"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-14"
+        }
+      ],
+      "main_text": "検証記事13 記事13の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "bafca788cdb4654e9b6930528705292fa1f6da410fff3544ed446271fed76ddc",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-13",
+      "robots_directives": [],
+      "source_sha256": "cc75cb2fef58fe84618ecd34237d02d9e4816942b8118798ed1daf28939fe41b",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事13"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事13",
+      "url": "https://articles.example.invalid/article-13"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事14{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事14\"}検証記事14記事14の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-14"
+      ],
+      "description": "検証記事14の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事14"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-15"
+        }
+      ],
+      "main_text": "検証記事14 記事14の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "cd1b334ee0ee07d2a754db3bcfc9fa4e613b2d49d9ec4471a8eae50c4346c0e0",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-14",
+      "robots_directives": [],
+      "source_sha256": "d461597490b0996716f1b5928efc837adee2cf5ed61550b1bd19e4d3c25dfafb",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事14"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事14",
+      "url": "https://articles.example.invalid/article-14"
+    },
+    {
+      "body_text": "検証記事15{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事15\"}検証記事15記事15の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-15"
+      ],
+      "description": "検証記事15の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事15"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-16"
+        }
+      ],
+      "main_text": "検証記事15 記事15の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "c2a34ce7b7d6519359fa236d5a1aaf4a75893185b51d13ec289292899684240b",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-15",
+      "robots_directives": [],
+      "source_sha256": "44c825670161025e340354a61ad58c49b2fd161d0f3752cc33740b3c4fdbcb60",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事15"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事15",
+      "url": "https://articles.example.invalid/article-15"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事16{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事16\"}検証記事16記事16の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-16"
+      ],
+      "description": "検証記事16の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事16"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-17"
+        }
+      ],
+      "main_text": "検証記事16 記事16の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "61ed5729d16abb889182150f4d01b0f2f1c205dcf8f504288a581d01da445639",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-16",
+      "robots_directives": [],
+      "source_sha256": "c2edd2a9e19902d6f55d5c4684ceb5b969ceab534a0fc7c168447f83343327cb",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事16"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事16",
+      "url": "https://articles.example.invalid/article-16"
+    },
+    {
+      "body_text": "検証記事17{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事17\"}検証記事17記事17の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-17"
+      ],
+      "description": "検証記事17の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事17"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-18"
+        }
+      ],
+      "main_text": "検証記事17 記事17の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "f0bde9831439aa6dbfc4b87f90754f932aafff1fa3f0f89d5b58b2a4a62b266c",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-17",
+      "robots_directives": [],
+      "source_sha256": "5f0aa934b387c6f8ee46b4a3a372388b2a8de5abed468cfb3faa97b6633ebeab",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事17"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事17",
+      "url": "https://articles.example.invalid/article-17"
+    },
+    {
+      "author": "合成編集部",
+      "body_text": "検証記事18{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"author\": {\"@type\": \"Organization\", \"name\": \"合成編集部\"}, \"datePublished\": \"2026年7月\", \"headline\": \"検証記事18\"}検証記事18記事18の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-18"
+      ],
+      "description": "検証記事18の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事18"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-19"
+        }
+      ],
+      "main_text": "検証記事18 記事18の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "f2dabec54190f2105b01af5e163634363b3a5e6e4459fa5435a8ef2b8a8a71e2",
+      "page_type": "Article",
+      "published_at": "2026-01-01",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-18",
+      "robots_directives": [],
+      "source_sha256": "cbfad8eeced54e1cae3a7caff180d056975b0bb3904a6375d5bf71468c1f8b52",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "author": {
+              "@type": "Organization",
+              "name": "合成編集部"
+            },
+            "datePublished": "2026年7月",
+            "headline": "検証記事18"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事18",
+      "url": "https://articles.example.invalid/article-18"
+    },
+    {
+      "body_text": "検証記事19{\"@context\": \"https://schema.org\", \"@type\": \"Article\", \"headline\": \"検証記事19\"}検証記事19記事19の背景、判断根拠、実施内容、確認結果を説明する合成本文です。次の記事",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-19"
+      ],
+      "description": "検証記事19の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事19"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "次の記事",
+          "url": "https://articles.example.invalid/article-20"
+        }
+      ],
+      "main_text": "検証記事19 記事19の背景、判断根拠、実施内容、確認結果を説明する合成本文です。 次の記事",
+      "normalized_content_sha256": "749c905222b232afe7937962cccf5ac744e8e86017d373323926ef3c8d16b68e",
+      "page_type": "Article",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-19",
+      "robots_directives": [],
+      "source_sha256": "1a59bbe2f1eb7f9bfe15038c488caab7ff279ba3abfcf15571db94b82a455c0f",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "検証記事19"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事19",
+      "url": "https://articles.example.invalid/article-19"
+    },
+    {
+      "body_text": "検証記事20{\"@context\":\"https://schema.org\",broken}検証記事20記事20の背景、判断根拠、実施内容、確認結果を説明する合成本文です。",
+      "canonical_urls": [
+        "https://articles.example.invalid/article-20"
+      ],
+      "description": "検証記事20の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "検証記事20"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "検証記事20 記事20の背景、判断根拠、実施内容、確認結果を説明する合成本文です。",
+      "normalized_content_sha256": "a342ac0a279b7a66fdeda5cc5517d91168426057572fc3332d3b6cfc492701f3",
+      "redirect_history": [],
+      "requested_url": "https://articles.example.invalid/article-20",
+      "robots_directives": [],
+      "source_sha256": "cad75822ef1ab43e73dda48df5e2947ffebecae15f03b632364299f738876764",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "parse_error": "Expecting property name enclosed in double quotes at line 1, column 34",
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "検証記事20",
+      "url": "https://articles.example.invalid/article-20"
+    }
+  ],
+  "robots_text": "User-agent: OAI-SearchBot\nDisallow: /article-20\nUser-agent: *\nAllow: /\n",
+  "robots_url": "https://articles.example.invalid/robots.txt",
+  "sitemap_urls": [
+    "https://articles.example.invalid/",
+    "https://articles.example.invalid/article-01",
+    "https://articles.example.invalid/article-02",
+    "https://articles.example.invalid/article-03",
+    "https://articles.example.invalid/article-04",
+    "https://articles.example.invalid/article-05",
+    "https://articles.example.invalid/article-06",
+    "https://articles.example.invalid/article-07",
+    "https://articles.example.invalid/article-08",
+    "https://articles.example.invalid/article-09",
+    "https://articles.example.invalid/article-10",
+    "https://articles.example.invalid/article-11",
+    "https://articles.example.invalid/article-12",
+    "https://articles.example.invalid/article-13",
+    "https://articles.example.invalid/article-14",
+    "https://articles.example.invalid/article-15",
+    "https://articles.example.invalid/article-16",
+    "https://articles.example.invalid/article-17",
+    "https://articles.example.invalid/article-18",
+    "https://articles.example.invalid/article-19"
+  ],
+  "start_url": "https://articles.example.invalid/"
+}

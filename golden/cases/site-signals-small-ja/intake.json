@@ -1,0 +1,10 @@
+{
+  "blocker_count": 0,
+  "findings": [],
+  "scanned_pages": 4,
+  "scanner_version": "2026.07",
+  "schema_version": "1.0",
+  "start_url": "https://signals.example.invalid/",
+  "status": "clear",
+  "warning_count": 0
+}

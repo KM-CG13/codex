@@ -1,0 +1,962 @@
+{
+  "fetch_errors": [],
+  "pages": [
+    {
+      "body_text": "トピッククラスタ一覧{\"@context\": \"https://schema.org\", \"@type\": \"CollectionPage\", \"name\": \"トピッククラスタ一覧\"}トピッククラスタ一覧二十件の解説ページを一つの主題にまとめた中規模の合成サイトです。項目1項目2項目3項目4項目5項目6項目7項目8項目9項目10項目11項目12項目13項目14項目15項目16項目17項目18項目19",
+      "canonical_urls": [
+        "https://cluster.example.invalid/"
+      ],
+      "description": "トピッククラスタ一覧の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピッククラスタ一覧"
+        }
+      ],
+      "language": "ja",
+      "links": [
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目1",
+          "url": "https://cluster.example.invalid/topic-01"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目2",
+          "url": "https://cluster.example.invalid/topic-02"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目3",
+          "url": "https://cluster.example.invalid/topic-03"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目4",
+          "url": "https://cluster.example.invalid/topic-04"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目5",
+          "url": "https://cluster.example.invalid/topic-05"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目6",
+          "url": "https://cluster.example.invalid/topic-06"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目7",
+          "url": "https://cluster.example.invalid/topic-07"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目8",
+          "url": "https://cluster.example.invalid/topic-08"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目9",
+          "url": "https://cluster.example.invalid/topic-09"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目10",
+          "url": "https://cluster.example.invalid/topic-10"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目11",
+          "url": "https://cluster.example.invalid/topic-11"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目12",
+          "url": "https://cluster.example.invalid/topic-12"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目13",
+          "url": "https://cluster.example.invalid/topic-13"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目14",
+          "url": "https://cluster.example.invalid/topic-14"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目15",
+          "url": "https://cluster.example.invalid/topic-15"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目16",
+          "url": "https://cluster.example.invalid/topic-16"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目17",
+          "url": "https://cluster.example.invalid/topic-17"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目18",
+          "url": "https://cluster.example.invalid/topic-18"
+        },
+        {
+          "internal": true,
+          "rel": [],
+          "text": "項目19",
+          "url": "https://cluster.example.invalid/topic-19"
+        }
+      ],
+      "main_text": "トピッククラスタ一覧 二十件の解説ページを一つの主題にまとめた中規模の合成サイトです。 項目1 項目2 項目3 項目4 項目5 項目6 項目7 項目8 項目9 項目10 項目11 項目12 項目13 項目14 項目15 項目16 項目17 項目18 項目19",
+      "normalized_content_sha256": "dae3aef2e7af9fbcb51968537072303eda938af86748958276af17a007ff193d",
+      "page_type": "CollectionPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/",
+      "robots_directives": [],
+      "source_sha256": "d82d1412949c091a8ea8221e24e2d462cdf0f144be575ffd63de533c87587a54",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "トピッククラスタ一覧"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピッククラスタ一覧",
+      "url": "https://cluster.example.invalid/"
+    },
+    {
+      "body_text": "トピック項目01{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目01\"}トピック項目01項目1の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-01"
+      ],
+      "description": "トピック項目01の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目01"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目01 項目1の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "b80edf79cc5bb02837927ff2594cf2ccb91c4fc36080a20df62b41945f00fa36",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-01",
+      "robots_directives": [],
+      "source_sha256": "5c5edf9b19a988ec3b81dd17aca1e411ffd4c74be354b127f0681be1de150022",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目01"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目01",
+      "url": "https://cluster.example.invalid/topic-01"
+    },
+    {
+      "body_text": "トピック項目02{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目02\"}トピック項目02項目2の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-02"
+      ],
+      "description": "トピック項目02の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目02"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目02 項目2の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "e4bba658aec090969ec16c35a17cf9307d971debc2633f0e9735d0114a3d65db",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-02",
+      "robots_directives": [],
+      "source_sha256": "661cc5e89f1055b55cbd27fe2b3fc82f071e8bd841448252928bb0d7048ef80c",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目02"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目02",
+      "url": "https://cluster.example.invalid/topic-02"
+    },
+    {
+      "body_text": "トピック項目03{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目03\"}トピック項目03項目3の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-03"
+      ],
+      "description": "トピック項目03の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目03"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目03 項目3の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "4b13c96b3109cd752aa0bd789984823dc841c7e16ab15879ad53cfbd89746659",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-03",
+      "robots_directives": [],
+      "source_sha256": "aac60b7d024ee57bb3df37b8f05340e4d84d3dcc746fb98f1c25ce5f536a96fa",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目03"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目03",
+      "url": "https://cluster.example.invalid/topic-03"
+    },
+    {
+      "body_text": "トピック項目04{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目04\"}トピック項目04項目4の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-04"
+      ],
+      "description": "トピック項目04の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目04"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目04 項目4の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "9e19f9d39ef04e9f8eb883d0a51da436dd49d285507857a9ebb33700df51ab6c",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-04",
+      "robots_directives": [],
+      "source_sha256": "6f7adaac035475b565154d032f473f04cabce5e451b576281d07f895387cb9bf",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目04"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目04",
+      "url": "https://cluster.example.invalid/topic-04"
+    },
+    {
+      "body_text": "トピック項目05{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目05\"}トピック項目05項目5の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-05"
+      ],
+      "description": "トピック項目05の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目05"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目05 項目5の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "6a26d70c0c4dc67009fa3c20b0a778ffbe7a1c2021aa3b5c3716e57ce4709c4c",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-05",
+      "robots_directives": [],
+      "source_sha256": "6f25a336a9f40c46dc917029294203ea7e69d59a3212fd0472ef10b52c41010c",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目05"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目05",
+      "url": "https://cluster.example.invalid/topic-05"
+    },
+    {
+      "body_text": "トピック項目06{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目06\"}トピック項目06項目6の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-06"
+      ],
+      "description": "トピック項目06の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目06"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目06 項目6の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "ebab0a2edff817b405cef1d2ef05b16d7214969b27b043c6d05a857bbe450b9e",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-06",
+      "robots_directives": [],
+      "source_sha256": "e15a08f9b67bb0845c6658a621582317b1e083acafe7ebb045cedcd4da5148c8",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目06"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目06",
+      "url": "https://cluster.example.invalid/topic-06"
+    },
+    {
+      "body_text": "トピック項目07{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目07\"}トピック項目07項目7の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-07"
+      ],
+      "description": "トピック項目07の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目07"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目07 項目7の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "e13507b9de3e9f277ab5e985871c18e9081e0164be7b77698a8f158df6c496fc",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-07",
+      "robots_directives": [],
+      "source_sha256": "5d83b449046068e831f056af0069a3f03459ed816f661ac70200c991ba573f8a",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目07"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目07",
+      "url": "https://cluster.example.invalid/topic-07"
+    },
+    {
+      "body_text": "トピック項目08{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目08\"}トピック項目08項目8の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-08"
+      ],
+      "description": "トピック項目08の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目08"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目08 項目8の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "53f8ed7faa0b7ce73abb55165a3d5f0020fe0b70d604a35e3e34ad6e0ff6b768",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-08",
+      "robots_directives": [],
+      "source_sha256": "26ca795cc4d3a3d0d7056dfc97ce3591e2a7cb22722a6332672e73b3424db43f",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目08"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目08",
+      "url": "https://cluster.example.invalid/topic-08"
+    },
+    {
+      "body_text": "トピック項目09{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目09\"}トピック項目09項目9の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-09"
+      ],
+      "description": "トピック項目09の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目09"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目09 項目9の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "0c328c44450a20b4493a76c23a35f480750cc57b4ef95288c1475823620a5b44",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-09",
+      "robots_directives": [],
+      "source_sha256": "ddb9471894b685bf1cf217c1e50ec983372cd7dcd0642afca85151a2f1298a59",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目09"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目09",
+      "url": "https://cluster.example.invalid/topic-09"
+    },
+    {
+      "body_text": "トピック項目10{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目10\"}トピック項目10項目10の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-10"
+      ],
+      "description": "トピック項目10の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目10"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目10 項目10の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "5d4662eb16dd0554ed4fd8d63cc23726bd19de76868ab4cc3d25500660205a65",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-10",
+      "robots_directives": [],
+      "source_sha256": "4b6f09121d9d2bce8b21e24f24ec0f8e7ce48d949a5c92c3e0082886dfdf03a8",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目10"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目10",
+      "url": "https://cluster.example.invalid/topic-10"
+    },
+    {
+      "body_text": "トピック項目11{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目11\"}トピック項目11項目11の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-11"
+      ],
+      "description": "トピック項目11の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目11"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目11 項目11の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "a1f8993996993110c3aac0bbf7d259a4a395b902b9d93a617651a0be4823d0aa",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-11",
+      "robots_directives": [],
+      "source_sha256": "748c0884d6ae785501065e51abd7ea7a49f60f832bdef1365af94ba3eef7bf6a",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目11"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目11",
+      "url": "https://cluster.example.invalid/topic-11"
+    },
+    {
+      "body_text": "トピック項目12{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目12\"}トピック項目12項目12の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-12"
+      ],
+      "description": "トピック項目12の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目12"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目12 項目12の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "b5d23c3ec1c8695183ea953c48424eb792d147ecd99ff46660323890d3161fae",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-12",
+      "robots_directives": [],
+      "source_sha256": "73dd620197b8487140d79d6c54505a1a9db185f7321ea0bafe3834b573088d43",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目12"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目12",
+      "url": "https://cluster.example.invalid/topic-12"
+    },
+    {
+      "body_text": "トピック項目13{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目13\"}トピック項目13項目13の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-13"
+      ],
+      "description": "トピック項目13の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目13"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目13 項目13の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "cdb55e24719fc2ebc499d6263eee6db3b637a49f58c78b0cddac614c1db2e6ac",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-13",
+      "robots_directives": [],
+      "source_sha256": "3887159cccd5cb368e5f09e15795cbb822256701d14a16c8f12d73b7b5904e7a",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目13"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目13",
+      "url": "https://cluster.example.invalid/topic-13"
+    },
+    {
+      "body_text": "トピック項目14{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目14\"}トピック項目14項目14の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-14"
+      ],
+      "description": "トピック項目14の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目14"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目14 項目14の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "95fc2c7a3cfa12cb6ce4e1e61d280f2ce82ae0a5466f4188394b868fd4eaf9d2",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-14",
+      "robots_directives": [],
+      "source_sha256": "460ced9df5b059264b28f1cd3227ae8daf1d6e59c586e188dcbff0fe290bdea1",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目14"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目14",
+      "url": "https://cluster.example.invalid/topic-14"
+    },
+    {
+      "body_text": "トピック項目15{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目15\"}トピック項目15項目15の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-15"
+      ],
+      "description": "トピック項目15の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目15"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目15 項目15の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "7f5ca5661ebd8e0a5888eb49592e495e67c56067933195e46d76d1e7dbc115a4",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-15",
+      "robots_directives": [],
+      "source_sha256": "b93dc48449073f4c6751b79e4b64cc645c2918257a7010be1cc73f891ff30f0d",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目15"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目15",
+      "url": "https://cluster.example.invalid/topic-15"
+    },
+    {
+      "body_text": "トピック項目16{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目16\"}トピック項目16項目16の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-16"
+      ],
+      "description": "トピック項目16の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目16"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目16 項目16の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "c89b5b661a2a462741d07ac4256c4de02d362874c11986dac0be88d9b018ef21",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-16",
+      "robots_directives": [],
+      "source_sha256": "e52abc1b4a0e2d98cdbc5a84e40d47b4942465c68e9b06ac1be43cdddc92a7e5",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目16"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目16",
+      "url": "https://cluster.example.invalid/topic-16"
+    },
+    {
+      "body_text": "トピック項目17{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目17\"}トピック項目17項目17の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-17"
+      ],
+      "description": "トピック項目17の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目17"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目17 項目17の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "4e0c31665d55f01d9d6763569a9c5aac680b3706fe2c6f7ef73d81d0946ccc75",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-17",
+      "robots_directives": [],
+      "source_sha256": "961cffe27093e740bc16091b9e2f4819cb325c31fe6845e613a0d6eed2c8924a",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目17"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目17",
+      "url": "https://cluster.example.invalid/topic-17"
+    },
+    {
+      "body_text": "トピック項目18{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"トピック項目18\"}トピック項目18項目18の前提、実施手順、確認条件、更新方法を説明します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-18"
+      ],
+      "description": "トピック項目18の目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "トピック項目18"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "トピック項目18 項目18の前提、実施手順、確認条件、更新方法を説明します。",
+      "normalized_content_sha256": "30b3614aa32d9adc93a21032a35378445f719ab097e6c5550c5c20135689a922",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-18",
+      "robots_directives": [],
+      "source_sha256": "1e7486392d049a06c07fd179f4038a9351a271f3a35b58825aca40d7625c34a3",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "トピック項目18"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "トピック項目18",
+      "url": "https://cluster.example.invalid/topic-18"
+    },
+    {
+      "body_text": "重複するトピック{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"重複するトピック\"}重複するトピックこの二つのページは同じ本文を持ち、重複診断を確認します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-19"
+      ],
+      "description": "重複するトピックの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "重複するトピック"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "重複するトピック この二つのページは同じ本文を持ち、重複診断を確認します。",
+      "normalized_content_sha256": "0561c6b0fc4266f738972f868709018e8f18c5cc5efa454de7a3fbaf83be9969",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-19",
+      "robots_directives": [],
+      "source_sha256": "19eb2d8edbbd4e41303613312b975a3bb6642e6e92897c9fcb9cfe59e0b727f9",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "重複するトピック"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "重複するトピック",
+      "url": "https://cluster.example.invalid/topic-19"
+    },
+    {
+      "body_text": "重複するトピック{\"@context\": \"https://schema.org\", \"@type\": \"WebPage\", \"name\": \"重複するトピック\"}重複するトピックこの二つのページは同じ本文を持ち、重複診断を確認します。",
+      "canonical_urls": [
+        "https://cluster.example.invalid/topic-20"
+      ],
+      "description": "重複するトピックの目的、内容、利用条件を説明します。",
+      "extraction_warnings": [],
+      "headers": {
+        "content-type": "text/html; charset=utf-8"
+      },
+      "headings": [
+        {
+          "level": 1,
+          "text": "重複するトピック"
+        }
+      ],
+      "language": "ja",
+      "links": [],
+      "main_text": "重複するトピック この二つのページは同じ本文を持ち、重複診断を確認します。",
+      "normalized_content_sha256": "0561c6b0fc4266f738972f868709018e8f18c5cc5efa454de7a3fbaf83be9969",
+      "page_type": "WebPage",
+      "redirect_history": [],
+      "requested_url": "https://cluster.example.invalid/topic-20",
+      "robots_directives": [],
+      "source_sha256": "57653999714d2f6e9b9d3512f84d9096974dd01a435cde1ed6a8c48e6e8b7b21",
+      "status_code": 200,
+      "structured_data": [
+        {
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": "重複するトピック"
+          },
+          "syntax": "json-ld"
+        }
+      ],
+      "title": "重複するトピック",
+      "url": "https://cluster.example.invalid/topic-20"
+    }
+  ],
+  "sitemap_urls": [
+    "https://cluster.example.invalid/",
+    "https://cluster.example.invalid/topic-01",
+    "https://cluster.example.invalid/topic-02",
+    "https://cluster.example.invalid/topic-03",
+    "https://cluster.example.invalid/topic-04",
+    "https://cluster.example.invalid/topic-05",
+    "https://cluster.example.invalid/topic-06",
+    "https://cluster.example.invalid/topic-07",
+    "https://cluster.example.invalid/topic-08",
+    "https://cluster.example.invalid/topic-09",
+    "https://cluster.example.invalid/topic-10",
+    "https://cluster.example.invalid/topic-11",
+    "https://cluster.example.invalid/topic-12",
+    "https://cluster.example.invalid/topic-13",
+    "https://cluster.example.invalid/topic-14",
+    "https://cluster.example.invalid/topic-15",
+    "https://cluster.example.invalid/topic-16",
+    "https://cluster.example.invalid/topic-17",
+    "https://cluster.example.invalid/topic-18",
+    "https://cluster.example.invalid/topic-19"
+  ],
+  "start_url": "https://cluster.example.invalid/"
+}
